@@ -44,7 +44,11 @@ def flatten_text(value: object) -> str:
 def spoken_sentence(formatted_text: object) -> str:
     # The existing audio guide says parenthetical English glosses and notes are
     # omitted from the spoken audio.
-    text = re.sub(r"\s*\([^)]*\)", "", flatten_text(formatted_text))
+    text = flatten_text(formatted_text)
+    # Imperative examples show the addressee as a visual label (for example,
+    # "TÚ:"). Keep that label in the vocabulary UI, but do not speak it.
+    text = re.sub(r"^\s*(?:TÚ|NOSOTROS|USTEDES)\s*:\s*", "", text, flags=re.IGNORECASE)
+    text = re.sub(r"\s*\([^)]*\)", "", text)
     return re.sub(r"\s+", " ", text).strip()
 
 

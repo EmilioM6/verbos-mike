@@ -1163,6 +1163,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "Baila"
@@ -1173,6 +1174,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "Bailemo"
@@ -1183,6 +1185,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "Bailen"
@@ -1199,6 +1202,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "No"
@@ -1213,6 +1217,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "No"
@@ -1227,6 +1232,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "No"
@@ -2419,6 +2425,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "Camina"
@@ -2433,6 +2440,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "Caminemo"
@@ -2455,6 +2463,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "Caminen"
@@ -2479,6 +2488,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "No"
@@ -2497,6 +2507,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "No"
@@ -2523,6 +2534,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "No"
@@ -3799,6 +3811,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "Canta"
@@ -3821,6 +3834,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "Cantemo"
@@ -3839,6 +3853,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "Canten"
@@ -3859,6 +3874,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "No"
@@ -3885,6 +3901,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "No"
@@ -3903,6 +3920,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "No"
@@ -4995,6 +5013,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "Compra"
@@ -5017,6 +5036,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "Compremos"
@@ -5035,6 +5055,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "Compren"
@@ -5075,6 +5096,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "No"
@@ -5097,6 +5119,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "No"
@@ -5115,6 +5138,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "No"
@@ -6208,6 +6232,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "Habla"
@@ -6226,6 +6251,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "Hablemos"
@@ -6240,6 +6266,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "Hablen"
@@ -6264,6 +6291,7 @@
             "examples": [
               {
                 "text": [
+                  "TÚ: ",
                   "¡",
                   {
                     "em": "No"
@@ -6286,6 +6314,7 @@
               },
               {
                 "text": [
+                  "NOSOTROS: ",
                   "¡",
                   {
                     "em": "No"
@@ -6308,6 +6337,7 @@
               },
               {
                 "text": [
+                  "USTEDES: ",
                   "¡",
                   {
                     "em": "No"
