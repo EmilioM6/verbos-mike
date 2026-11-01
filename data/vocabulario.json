@@ -3,7 +3,6 @@
     "time_groups": [
       {
         "time": "Presente",
-        "topic": "Los estilos de baile",
         "tenses": [
           {
             "title": "Presente",
@@ -31,7 +30,11 @@
                   },
                   " ",
                   {
-                    "strong": "baile contemporáneo / moderno"
+                    "strong": "baile"
+                  },
+                  " ",
+                  {
+                    "strong": "moderno"
                   },
                   "."
                 ],
@@ -73,7 +76,23 @@
                   },
                   " ",
                   {
-                    "strong": "baile en línea (line dancing)"
+                    "strong": "baile"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "línea"
+                  },
+                  " ",
+                  {
+                    "strong": "(line"
+                  },
+                  " ",
+                  {
+                    "strong": "dancing)"
                   },
                   "."
                 ],
@@ -87,7 +106,11 @@
                   },
                   " ",
                   {
-                    "strong": "hip hop"
+                    "strong": "hip"
+                  },
+                  " ",
+                  {
+                    "strong": "hop"
                   },
                   "."
                 ],
@@ -103,13 +126,17 @@
                 "text": [
                   "Yo ",
                   {
-                    "em": "estoy bailando"
+                    "em": "estoy"
+                  },
+                  " ",
+                  {
+                    "em": "bailando"
                   },
                   " ",
                   {
                     "strong": "ballet"
                   },
-                  " (en este momento)."
+                  " en este momento."
                 ],
                 "audio": "audio/bailar/presente/presente-progresivo/example-01.mp3"
               },
@@ -117,13 +144,21 @@
                 "text": [
                   "Tú ",
                   {
-                    "em": "estás bailando"
+                    "em": "estás"
                   },
                   " ",
                   {
-                    "strong": "baile contemporáneo / moderno"
+                    "em": "bailando"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "baile"
+                  },
+                  " ",
+                  {
+                    "strong": "moderno"
+                  },
+                  " en este momento."
                 ],
                 "audio": "audio/bailar/presente/presente-progresivo/example-02.mp3"
               },
@@ -131,13 +166,17 @@
                 "text": [
                   "Él ",
                   {
-                    "em": "está bailando"
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "bailando"
                   },
                   " ",
                   {
                     "strong": "flamenco"
                   },
-                  "."
+                  " en este momento."
                 ],
                 "audio": "audio/bailar/presente/presente-progresivo/example-03.mp3"
               },
@@ -145,13 +184,17 @@
                 "text": [
                   "Ella ",
                   {
-                    "em": "está bailando"
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "bailando"
                   },
                   " ",
                   {
                     "strong": "salsa"
                   },
-                  "."
+                  " en este momento."
                 ],
                 "audio": "audio/bailar/presente/presente-progresivo/example-04.mp3"
               },
@@ -159,13 +202,33 @@
                 "text": [
                   "Nosotros ",
                   {
-                    "em": "estamos bailando"
+                    "em": "estamos"
                   },
                   " ",
                   {
-                    "strong": "baile en línea (line dancing)"
+                    "em": "bailando"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "baile"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "línea"
+                  },
+                  " ",
+                  {
+                    "strong": "(line"
+                  },
+                  " ",
+                  {
+                    "strong": "dancing)"
+                  },
+                  " en este momento."
                 ],
                 "audio": "audio/bailar/presente/presente-progresivo/example-05.mp3"
               },
@@ -173,23 +236,31 @@
                 "text": [
                   "Ellos ",
                   {
-                    "em": "están bailando"
+                    "em": "están"
                   },
                   " ",
                   {
-                    "strong": "hip hop"
+                    "em": "bailando"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "hip"
+                  },
+                  " ",
+                  {
+                    "strong": "hop"
+                  },
+                  " en este momento."
                 ],
                 "audio": "audio/bailar/presente/presente-progresivo/example-06.mp3"
               }
             ]
           }
-        ]
+        ],
+        "topic": "Los estilos de baile"
       },
       {
         "time": "Pasado",
-        "topic": "Nivel o capacidad de baile",
         "tenses": [
           {
             "title": "Pretérito",
@@ -203,9 +274,16 @@
                   },
                   " ",
                   {
-                    "strong": "muy mal"
+                    "strong": "muy"
                   },
-                  " anoche (last night)."
+                  " ",
+                  {
+                    "strong": "mal"
+                  },
+                  " anoche (last night)",
+                  {
+                    "em": "."
+                  }
                 ],
                 "audio": "audio/bailar/pasado/preterito/example-01.mp3"
               },
@@ -259,7 +337,11 @@
                   },
                   " ",
                   {
-                    "strong": "muy bien"
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "bien"
                   },
                   " el mes pasado."
                 ],
@@ -289,11 +371,19 @@
                 "text": [
                   "Yo ",
                   {
-                    "em": "he bailado"
+                    "em": "he"
                   },
                   " ",
                   {
-                    "strong": "muy mal"
+                    "em": "bailado"
+                  },
+                  " ",
+                  {
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "mal"
                   },
                   "."
                 ],
@@ -303,7 +393,11 @@
                 "text": [
                   "Tú ",
                   {
-                    "em": "has bailado"
+                    "em": "has"
+                  },
+                  " ",
+                  {
+                    "em": "bailado"
                   },
                   " ",
                   {
@@ -317,7 +411,11 @@
                 "text": [
                   "Él ",
                   {
-                    "em": "ha bailado"
+                    "em": "ha"
+                  },
+                  " ",
+                  {
+                    "em": "bailado"
                   },
                   " ",
                   {
@@ -331,7 +429,11 @@
                 "text": [
                   "Ella ",
                   {
-                    "em": "ha bailado"
+                    "em": "ha"
+                  },
+                  " ",
+                  {
+                    "em": "bailado"
                   },
                   " ",
                   {
@@ -345,11 +447,19 @@
                 "text": [
                   "Nosotros ",
                   {
-                    "em": "hemos bailado"
+                    "em": "hemos"
                   },
                   " ",
                   {
-                    "strong": "muy bien"
+                    "em": "bailado"
+                  },
+                  " ",
+                  {
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "bien"
                   },
                   "."
                 ],
@@ -359,7 +469,11 @@
                 "text": [
                   "Ellos ",
                   {
-                    "em": "han bailado"
+                    "em": "han"
+                  },
+                  " ",
+                  {
+                    "em": "bailado"
                   },
                   " ",
                   {
@@ -383,7 +497,11 @@
                   },
                   " ",
                   {
-                    "strong": "muy mal"
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "mal"
                   },
                   " cuando era niña (when I was a child)."
                 ],
@@ -413,7 +531,7 @@
                   {
                     "strong": "regular"
                   },
-                  " cuando era joven (when he was young)."
+                  " cuando era joven (when you were young)."
                 ],
                 "audio": "audio/bailar/pasado/imperfecto/example-03.mp3"
               },
@@ -427,7 +545,7 @@
                   {
                     "strong": "bien"
                   },
-                  " cuando era joven (when she was young)."
+                  " cuando era joven (when you were young)."
                 ],
                 "audio": "audio/bailar/pasado/imperfecto/example-04.mp3"
               },
@@ -439,7 +557,11 @@
                   },
                   " ",
                   {
-                    "strong": "muy bien"
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "bien"
                   },
                   " cuando éramos jóvenes (when we were young)."
                 ],
@@ -455,17 +577,17 @@
                   {
                     "strong": "excelente"
                   },
-                  " cuando eran jóvenes (when they were young)."
+                  " cuando eran jóvenes (when we were young)."
                 ],
                 "audio": "audio/bailar/pasado/imperfecto/example-06.mp3"
               }
             ]
           }
-        ]
+        ],
+        "topic": "Nivel o capacidad de baile"
       },
       {
         "time": "Futuro",
-        "topic": "Lugares donde bailamos",
         "tenses": [
           {
             "title": "Futuro",
@@ -479,7 +601,11 @@
                   },
                   " en ",
                   {
-                    "strong": "la discoteca"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "discoteca"
                   },
                   " mañana."
                 ],
@@ -493,7 +619,11 @@
                   },
                   " en ",
                   {
-                    "strong": "el teatro"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "teatro"
                   },
                   " el próximo fin de semana (next weekend)."
                 ],
@@ -507,7 +637,11 @@
                   },
                   " en ",
                   {
-                    "strong": "el show"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "show"
                   },
                   " la próxima semana (next week)."
                 ],
@@ -521,7 +655,11 @@
                   },
                   " en ",
                   {
-                    "strong": "la fiesta"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "fiesta"
                   },
                   " el próximo mes (next month)."
                 ],
@@ -535,15 +673,31 @@
                   },
                   " en ",
                   {
-                    "strong": "la academia de baile"
+                    "strong": "la"
                   },
-                  " el próximo año (next year)."
+                  " ",
+                  {
+                    "strong": "academia"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "baile"
+                  },
+                  " el próximo año (next year)",
+                  {
+                    "strong": "."
+                  }
                 ],
                 "audio": "audio/bailar/futuro/futuro/example-05.mp3"
               }
             ]
           }
-        ]
+        ],
+        "topic": "Lugares donde bailamos"
       },
       {
         "time": "Condicional",
@@ -560,9 +714,21 @@
                   },
                   " en ",
                   {
-                    "strong": "la academia de baile"
+                    "strong": "la"
                   },
-                  ", pero no puedo."
+                  " ",
+                  {
+                    "strong": "academia"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "baile"
+                  },
+                  "."
                 ],
                 "audio": "audio/bailar/condicional/condicional/example-01.mp3"
               },
@@ -574,9 +740,29 @@
                   },
                   " en ",
                   {
-                    "strong": "el salón de baile (dance hall)"
+                    "strong": "el"
                   },
-                  ", pero no quieres."
+                  " ",
+                  {
+                    "strong": "salón"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "baile"
+                  },
+                  " ",
+                  {
+                    "strong": "(dance"
+                  },
+                  " ",
+                  {
+                    "strong": "hall)"
+                  },
+                  "."
                 ],
                 "audio": "audio/bailar/condicional/condicional/example-02.mp3"
               },
@@ -588,9 +774,13 @@
                   },
                   " en ",
                   {
-                    "strong": "la discoteca"
+                    "strong": "la"
                   },
-                  ", pero no quiere."
+                  " ",
+                  {
+                    "strong": "discoteca"
+                  },
+                  "."
                 ],
                 "audio": "audio/bailar/condicional/condicional/example-03.mp3"
               },
@@ -602,9 +792,17 @@
                   },
                   " en ",
                   {
-                    "strong": "el escenario (stage)"
+                    "strong": "el"
                   },
-                  ", pero no podemos."
+                  " ",
+                  {
+                    "strong": "escenario"
+                  },
+                  " ",
+                  {
+                    "strong": "(stage)"
+                  },
+                  "."
                 ],
                 "audio": "audio/bailar/condicional/condicional/example-04.mp3"
               },
@@ -616,9 +814,21 @@
                   },
                   " en ",
                   {
-                    "strong": "el show de Broadway"
+                    "strong": "el"
                   },
-                  ", pero no pueden."
+                  " ",
+                  {
+                    "strong": "show"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "Broadway"
+                  },
+                  "."
                 ],
                 "audio": "audio/bailar/condicional/condicional/example-05.mp3"
               }
@@ -628,7 +838,6 @@
       },
       {
         "time": "Subjuntivo",
-        "topic": "¿Con quién bailamos?",
         "tenses": [
           {
             "title": "Subjuntivo presente",
@@ -638,11 +847,23 @@
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "yo baile"
+                    "em": "yo"
                   },
                   " ",
                   {
-                    "strong": "contigo (with you)"
+                    "em": "baile"
+                  },
+                  " ",
+                  {
+                    "strong": "contigo"
+                  },
+                  " ",
+                  {
+                    "strong": "(with"
+                  },
+                  " ",
+                  {
+                    "strong": "you)"
                   },
                   "."
                 ],
@@ -652,13 +873,24 @@
                 "text": [
                   "Yo espero que ",
                   {
-                    "em": "tú bailes"
+                    "em": "tú"
                   },
                   " ",
                   {
-                    "strong": "conmigo (with me)"
+                    "em": "bailes"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "conmigo"
+                  },
+                  " ",
+                  {
+                    "strong": "(with"
+                  },
+                  " ",
+                  {
+                    "strong": "me)."
+                  }
                 ],
                 "audio": "audio/bailar/subjuntivo/subjuntivo-presente/example-02.mp3"
               },
@@ -666,13 +898,36 @@
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "él baile"
+                    "em": "él"
                   },
                   " ",
                   {
-                    "strong": "con su esposa (with his wife)"
+                    "em": "baile"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "con"
+                  },
+                  " ",
+                  {
+                    "strong": "su"
+                  },
+                  " ",
+                  {
+                    "strong": "esposa"
+                  },
+                  " ",
+                  {
+                    "strong": "(with"
+                  },
+                  " ",
+                  {
+                    "strong": "his"
+                  },
+                  " ",
+                  {
+                    "strong": "wife)."
+                  }
                 ],
                 "audio": "audio/bailar/subjuntivo/subjuntivo-presente/example-03.mp3"
               },
@@ -680,13 +935,23 @@
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "nosotros bailemos"
+                    "em": "nosotros"
                   },
                   " ",
                   {
-                    "strong": "juntos (together)"
+                    "em": "bailemos"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "juntos"
+                  },
+                  " ",
+                  {
+                    "strong": "(together)"
+                  },
+                  {
+                    "em": "."
+                  }
                 ],
                 "audio": "audio/bailar/subjuntivo/subjuntivo-presente/example-04.mp3"
               },
@@ -694,11 +959,35 @@
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "ellos bailen"
+                    "em": "ellos"
                   },
                   " ",
                   {
-                    "strong": "con sus amigos (with their friends)"
+                    "em": "bailen"
+                  },
+                  " ",
+                  {
+                    "strong": "con"
+                  },
+                  " ",
+                  {
+                    "strong": "sus"
+                  },
+                  " ",
+                  {
+                    "strong": "amigos"
+                  },
+                  " ",
+                  {
+                    "strong": "(with"
+                  },
+                  " ",
+                  {
+                    "strong": "their"
+                  },
+                  " ",
+                  {
+                    "strong": "friends)"
                   },
                   "."
                 ],
@@ -714,11 +1003,23 @@
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "yo bailara"
+                    "em": "yo"
                   },
                   " ",
                   {
-                    "strong": "contigo (with you)"
+                    "em": "bailara"
+                  },
+                  " ",
+                  {
+                    "strong": "contigo"
+                  },
+                  " ",
+                  {
+                    "strong": "(with"
+                  },
+                  " ",
+                  {
+                    "strong": "you)"
                   },
                   "."
                 ],
@@ -728,13 +1029,24 @@
                 "text": [
                   "Yo esperé que ",
                   {
-                    "em": "tú bailaras"
+                    "em": "tú"
                   },
                   " ",
                   {
-                    "strong": "conmigo (with me)"
+                    "em": "bailaras"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "conmigo"
+                  },
+                  " ",
+                  {
+                    "strong": "(with"
+                  },
+                  " ",
+                  {
+                    "strong": "me)."
+                  }
                 ],
                 "audio": "audio/bailar/subjuntivo/subjuntivo-pasado/example-02.mp3"
               },
@@ -742,13 +1054,36 @@
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "él bailara"
+                    "em": "él"
                   },
                   " ",
                   {
-                    "strong": "con su esposa (with his wife)"
+                    "em": "bailara"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "con"
+                  },
+                  " ",
+                  {
+                    "strong": "su"
+                  },
+                  " ",
+                  {
+                    "strong": "esposa"
+                  },
+                  " ",
+                  {
+                    "strong": "(with"
+                  },
+                  " ",
+                  {
+                    "strong": "his"
+                  },
+                  " ",
+                  {
+                    "strong": "wife)."
+                  }
                 ],
                 "audio": "audio/bailar/subjuntivo/subjuntivo-pasado/example-03.mp3"
               },
@@ -756,13 +1091,23 @@
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "nosotros bailáramos"
+                    "em": "nosotros"
                   },
                   " ",
                   {
-                    "strong": "juntos (together)"
+                    "em": "bailáramos"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "juntos"
+                  },
+                  " ",
+                  {
+                    "strong": "(together)"
+                  },
+                  {
+                    "em": "."
+                  }
                 ],
                 "audio": "audio/bailar/subjuntivo/subjuntivo-pasado/example-04.mp3"
               },
@@ -770,11 +1115,35 @@
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "ellos bailaran"
+                    "em": "ellos"
                   },
                   " ",
                   {
-                    "strong": "con sus amigos (with their friends)"
+                    "em": "bailaran"
+                  },
+                  " ",
+                  {
+                    "strong": "con"
+                  },
+                  " ",
+                  {
+                    "strong": "sus"
+                  },
+                  " ",
+                  {
+                    "strong": "amigos"
+                  },
+                  " ",
+                  {
+                    "strong": "(with"
+                  },
+                  " ",
+                  {
+                    "strong": "their"
+                  },
+                  " ",
+                  {
+                    "strong": "friends)"
                   },
                   "."
                 ],
@@ -782,7 +1151,8 @@
               }
             ]
           }
-        ]
+        ],
+        "topic": "¿Con quién bailamos?"
       },
       {
         "time": "Imperativo",
@@ -797,7 +1167,7 @@
                   {
                     "em": "Baila"
                   },
-                  " (tú) en el teatro!"
+                  " en el teatro!"
                 ],
                 "audio": "audio/bailar/imperativo/positivo/example-01.mp3"
               },
@@ -805,9 +1175,9 @@
                 "text": [
                   "¡",
                   {
-                    "em": "Bailemos"
+                    "em": "Bailemo"
                   },
-                  " (nosotros) juntos! (let's dance together!)"
+                  "s juntos! (let´s dance together!)"
                 ],
                 "audio": "audio/bailar/imperativo/positivo/example-02.mp3"
               },
@@ -831,9 +1201,13 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No bailes"
+                    "em": "No"
                   },
-                  " (tú) mal!"
+                  " ",
+                  {
+                    "em": "bailes"
+                  },
+                  " mal!"
                 ],
                 "audio": "audio/bailar/imperativo/negativo/example-01.mp3"
               },
@@ -841,9 +1215,13 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No bailemos"
+                    "em": "No"
                   },
-                  " (nosotros) en la discoteca!"
+                  " ",
+                  {
+                    "em": "bailemos"
+                  },
+                  " en la discoteca!"
                 ],
                 "audio": "audio/bailar/imperativo/negativo/example-02.mp3"
               },
@@ -851,9 +1229,13 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No bailen"
+                    "em": "No"
                   },
-                  " (ustedes) salsa!"
+                  " ",
+                  {
+                    "em": "bailen"
+                  },
+                  " salsa!"
                 ],
                 "audio": "audio/bailar/imperativo/negativo/example-03.mp3"
               }
@@ -870,11 +1252,17 @@
           "translation": "the dance",
           "example": {
             "text": [
-              "Ana enseña ",
               {
-                "strong": "BAILE"
+                "strong": "Ana"
               },
-              "."
+              " ",
+              {
+                "strong": "enseña"
+              },
+              " ",
+              {
+                "strong": "BAILE."
+              }
             ],
             "audio": "audio/bailar/related-words/example-01.mp3"
           }
@@ -884,11 +1272,25 @@
           "translation": "the male dancer",
           "example": {
             "text": [
-              "Juan es ",
+              {
+                "strong": "Juan"
+              },
+              " ",
+              {
+                "strong": "es"
+              },
+              " ",
               {
                 "strong": "BAILARÍN"
               },
-              " de ballet."
+              " ",
+              {
+                "strong": "de"
+              },
+              " ",
+              {
+                "strong": "ballet."
+              }
             ],
             "audio": "audio/bailar/related-words/example-02.mp3"
           }
@@ -898,11 +1300,37 @@
           "translation": "the female dancer",
           "example": {
             "text": [
-              "María es ",
+              {
+                "strong": "María"
+              },
+              " ",
+              {
+                "strong": "es"
+              },
+              " ",
               {
                 "strong": "BAILARINA"
               },
-              " en un show de Broadway."
+              " ",
+              {
+                "strong": "en"
+              },
+              " ",
+              {
+                "strong": "un"
+              },
+              " ",
+              {
+                "strong": "show"
+              },
+              " ",
+              {
+                "strong": "de"
+              },
+              " ",
+              {
+                "strong": "Broadway."
+              }
             ],
             "audio": "audio/bailar/related-words/example-03.mp3"
           }
@@ -914,7 +1342,6 @@
     "time_groups": [
       {
         "time": "Presente",
-        "topic": "¿Dónde caminamos?",
         "tenses": [
           {
             "title": "Presente",
@@ -928,7 +1355,15 @@
                   },
                   " en ",
                   {
-                    "strong": "la acera (sidewalk)"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "acera"
+                  },
+                  " ",
+                  {
+                    "strong": "(sidewalk)"
                   },
                   "."
                 ],
@@ -942,9 +1377,12 @@
                   },
                   " en ",
                   {
-                    "strong": "la montaña"
+                    "strong": "la"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "montaña."
+                  }
                 ],
                 "audio": "audio/caminar/presente/presente/example-02.mp3"
               },
@@ -956,7 +1394,15 @@
                   },
                   " en ",
                   {
-                    "strong": "el bosque (forest)"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "bosque"
+                  },
+                  " ",
+                  {
+                    "strong": "(forest)"
                   },
                   "."
                 ],
@@ -970,7 +1416,15 @@
                   },
                   " en ",
                   {
-                    "strong": "la playa (beach)"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "playa"
+                  },
+                  " ",
+                  {
+                    "strong": "(beach)"
                   },
                   "."
                 ],
@@ -984,7 +1438,11 @@
                   },
                   " en ",
                   {
-                    "strong": "el parque"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "parque"
                   },
                   "."
                 ],
@@ -998,7 +1456,11 @@
                   },
                   " en ",
                   {
-                    "strong": "la ciudad"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "ciudad"
                   },
                   "."
                 ],
@@ -1014,93 +1476,172 @@
                 "text": [
                   "Yo ",
                   {
-                    "em": "estoy caminando"
+                    "em": "estoy"
+                  },
+                  " ",
+                  {
+                    "em": "caminando"
                   },
                   " en ",
                   {
-                    "strong": "la acera"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "acera"
                   },
                   " en este momento."
                 ],
-                "audio": "audio/caminar/presente/presente-progresivo/example-01-v2.mp3"
+                "audio": "audio/caminar/presente/presente-progresivo/example-01.mp3"
               },
               {
                 "text": [
                   "Tú ",
                   {
-                    "em": "estás caminando"
+                    "em": "estás"
                   },
-                  " en ",
+                  " ",
                   {
-                    "strong": "la máquina de caminar (treadmill)"
+                    "em": "caminando"
                   },
-                  " en este momento."
+                  " en la ",
+                  {
+                    "strong": "máquina"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "correr"
+                  },
+                  " ",
+                  {
+                    "strong": "(treadmill)"
+                  },
+                  " en este momento",
+                  {
+                    "strong": "."
+                  }
                 ],
-                "audio": "audio/caminar/presente/presente-progresivo/example-02-v2.mp3"
+                "audio": "audio/caminar/presente/presente-progresivo/example-02.mp3"
               },
               {
                 "text": [
                   "Ella ",
                   {
-                    "em": "está caminando"
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "caminando"
                   },
                   " en ",
                   {
-                    "strong": "el bosque (forest)"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "bosque"
+                  },
+                  " ",
+                  {
+                    "strong": "(forest)"
                   },
                   " en este momento."
                 ],
-                "audio": "audio/caminar/presente/presente-progresivo/example-03-v3.mp3"
+                "audio": "audio/caminar/presente/presente-progresivo/example-03.mp3"
               },
               {
                 "text": [
                   "Él ",
                   {
-                    "em": "está caminando"
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "caminando"
                   },
                   " en ",
                   {
-                    "strong": "el campo de golf"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "campo"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "golf"
                   },
                   " en este momento."
                 ],
-                "audio": "audio/caminar/presente/presente-progresivo/example-04-v2.mp3"
+                "audio": "audio/caminar/presente/presente-progresivo/example-04.mp3"
               },
               {
                 "text": [
                   "Nosotros ",
                   {
-                    "em": "estamos caminando"
+                    "em": "estamos"
                   },
-                  " en ",
+                  " ",
                   {
-                    "strong": "la playa (beach)"
+                    "em": "caminando"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "playa"
+                  },
+                  " ",
+                  {
+                    "strong": "(beach)"
                   },
                   " en este momento."
                 ],
-                "audio": "audio/caminar/presente/presente-progresivo/example-05-v2.mp3"
+                "audio": "audio/caminar/presente/presente-progresivo/example-05.mp3"
               },
               {
                 "text": [
                   "Ellos ",
                   {
-                    "em": "están caminando"
+                    "em": "están"
+                  },
+                  " ",
+                  {
+                    "em": "caminando"
                   },
                   " en ",
                   {
-                    "strong": "la montaña"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "montaña"
                   },
                   " en este momento."
                 ],
-                "audio": "audio/caminar/presente/presente-progresivo/example-06-v2.mp3"
+                "audio": "audio/caminar/presente/presente-progresivo/example-06.mp3"
               }
             ]
           }
-        ]
+        ],
+        "topic": "¿Dónde caminamos?"
       },
       {
         "time": "Pasado",
-        "topic": "Velocidad (speed) de caminata",
         "tenses": [
           {
             "title": "Pretérito",
@@ -1114,11 +1655,15 @@
                   },
                   " ",
                   {
-                    "strong": "muy lentamente"
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "lentamente"
                   },
                   " ayer."
                 ],
-                "audio": "audio/caminar/pasado/preterito/example-01-v2.mp3"
+                "audio": "audio/caminar/pasado/preterito/example-01.mp3"
               },
               {
                 "text": [
@@ -1132,7 +1677,7 @@
                   },
                   " esta mañana."
                 ],
-                "audio": "audio/caminar/pasado/preterito/example-02-v2.mp3"
+                "audio": "audio/caminar/pasado/preterito/example-02.mp3"
               },
               {
                 "text": [
@@ -1146,7 +1691,7 @@
                   },
                   " el fin de semana pasado."
                 ],
-                "audio": "audio/caminar/pasado/preterito/example-03-v2.mp3"
+                "audio": "audio/caminar/pasado/preterito/example-03.mp3"
               },
               {
                 "text": [
@@ -1160,7 +1705,7 @@
                   },
                   " ayer por la tarde."
                 ],
-                "audio": "audio/caminar/pasado/preterito/example-04-v2.mp3"
+                "audio": "audio/caminar/pasado/preterito/example-04.mp3"
               },
               {
                 "text": [
@@ -1170,11 +1715,15 @@
                   },
                   " ",
                   {
-                    "strong": "muy rápidamente"
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "rápidamente"
                   },
                   " anoche."
                 ],
-                "audio": "audio/caminar/pasado/preterito/example-05-v2.mp3"
+                "audio": "audio/caminar/pasado/preterito/example-05.mp3"
               }
             ]
           },
@@ -1186,11 +1735,19 @@
                 "text": [
                   "Yo ",
                   {
-                    "em": "he caminado"
+                    "em": "he"
                   },
                   " ",
                   {
-                    "strong": "muy lentamente"
+                    "em": "caminado"
+                  },
+                  " ",
+                  {
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "lentamente"
                   },
                   "."
                 ],
@@ -1200,7 +1757,11 @@
                 "text": [
                   "Tú ",
                   {
-                    "em": "has caminado"
+                    "em": "has"
+                  },
+                  " ",
+                  {
+                    "em": "caminado"
                   },
                   " ",
                   {
@@ -1214,7 +1775,11 @@
                 "text": [
                   "Él ",
                   {
-                    "em": "ha caminado"
+                    "em": "ha"
+                  },
+                  " ",
+                  {
+                    "em": "caminado"
                   },
                   " ",
                   {
@@ -1228,7 +1793,11 @@
                 "text": [
                   "Nosotros ",
                   {
-                    "em": "hemos caminado"
+                    "em": "hemos"
+                  },
+                  " ",
+                  {
+                    "em": "caminado"
                   },
                   " ",
                   {
@@ -1242,11 +1811,19 @@
                 "text": [
                   "Ellos ",
                   {
-                    "em": "han caminado"
+                    "em": "han"
                   },
                   " ",
                   {
-                    "strong": "muy rápidamente"
+                    "em": "caminado"
+                  },
+                  " ",
+                  {
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "rápidamente"
                   },
                   "."
                 ],
@@ -1266,11 +1843,15 @@
                   },
                   " ",
                   {
-                    "strong": "muy lentamente"
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "lentamente"
                   },
                   " cuando era pequeño (when I was little)."
                 ],
-                "audio": "audio/caminar/pasado/imperfecto/example-01-v2.mp3"
+                "audio": "audio/caminar/pasado/imperfecto/example-01.mp3"
               },
               {
                 "text": [
@@ -1284,7 +1865,7 @@
                   },
                   " cuando eras niña (when you were a child)."
                 ],
-                "audio": "audio/caminar/pasado/imperfecto/example-02-v2.mp3"
+                "audio": "audio/caminar/pasado/imperfecto/example-02.mp3"
               },
               {
                 "text": [
@@ -1298,7 +1879,7 @@
                   },
                   " cuando era joven (when she was young)."
                 ],
-                "audio": "audio/caminar/pasado/imperfecto/example-03-v2.mp3"
+                "audio": "audio/caminar/pasado/imperfecto/example-03.mp3"
               },
               {
                 "text": [
@@ -1312,7 +1893,7 @@
                   },
                   " cuando éramos jóvenes (when we were young)."
                 ],
-                "audio": "audio/caminar/pasado/imperfecto/example-04-v2.mp3"
+                "audio": "audio/caminar/pasado/imperfecto/example-04.mp3"
               },
               {
                 "text": [
@@ -1322,19 +1903,23 @@
                   },
                   " ",
                   {
-                    "strong": "muy rápidamente"
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "rápidamente"
                   },
                   " cuando eran niños (when they were kids)."
                 ],
-                "audio": "audio/caminar/pasado/imperfecto/example-05-v2.mp3"
+                "audio": "audio/caminar/pasado/imperfecto/example-05.mp3"
               }
             ]
           }
-        ]
+        ],
+        "topic": "Velocidad (speed) de caminata"
       },
       {
         "time": "Futuro",
-        "topic": "¿A qué hora caminamos?",
         "tenses": [
           {
             "title": "Futuro",
@@ -1348,11 +1933,10 @@
                   },
                   " ",
                   {
-                    "strong": "mañana por la mañana (tomorrow morning)"
-                  },
-                  "."
+                    "strong": "mañana."
+                  }
                 ],
-                "audio": "audio/caminar/futuro/futuro/example-01-v2.mp3"
+                "audio": "audio/caminar/futuro/futuro/example-01.mp3"
               },
               {
                 "text": [
@@ -1362,11 +1946,11 @@
                   },
                   " ",
                   {
-                    "strong": "mañana al medio día (tomorrow at noon)"
+                    "strong": "mañana"
                   },
                   "."
                 ],
-                "audio": "audio/caminar/futuro/futuro/example-02-v2.mp3"
+                "audio": "audio/caminar/futuro/futuro/example-02.mp3"
               },
               {
                 "text": [
@@ -1376,11 +1960,31 @@
                   },
                   " ",
                   {
-                    "strong": "pasado mañana por la tarde (passed tomorrow in the afternoon)"
+                    "strong": "pasado"
+                  },
+                  " ",
+                  {
+                    "strong": "mañana"
+                  },
+                  " ",
+                  {
+                    "strong": "(the"
+                  },
+                  " ",
+                  {
+                    "strong": "day"
+                  },
+                  " ",
+                  {
+                    "strong": "after"
+                  },
+                  " ",
+                  {
+                    "strong": "tomorrow)"
                   },
                   "."
                 ],
-                "audio": "audio/caminar/futuro/futuro/example-03-v2.mp3"
+                "audio": "audio/caminar/futuro/futuro/example-03.mp3"
               },
               {
                 "text": [
@@ -1390,11 +1994,15 @@
                   },
                   " ",
                   {
-                    "strong": "pasado mañana al medio día (passed tomorrow at noon)"
+                    "strong": "pasado"
+                  },
+                  " ",
+                  {
+                    "strong": "mañana"
                   },
                   "."
                 ],
-                "audio": "audio/caminar/futuro/futuro/example-04-v2.mp3"
+                "audio": "audio/caminar/futuro/futuro/example-04.mp3"
               },
               {
                 "text": [
@@ -1404,15 +2012,23 @@
                   },
                   " ",
                   {
-                    "strong": "pasado mañana por la noche (passed tomorrow at night)"
+                    "strong": "la"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "próxima"
+                  },
+                  " ",
+                  {
+                    "strong": "semana."
+                  }
                 ],
-                "audio": "audio/caminar/futuro/futuro/example-05-v2.mp3"
+                "audio": "audio/caminar/futuro/futuro/example-05.mp3"
               }
             ]
           }
-        ]
+        ],
+        "topic": "¿A qué hora caminamos?"
       },
       {
         "time": "Condicional",
@@ -1429,15 +2045,19 @@
                   },
                   " ",
                   {
-                    "strong": "al amanecer (dawn)"
+                    "strong": "al"
                   },
-                  ", pero soy ",
+                  " ",
                   {
-                    "strong": "perezoso"
+                    "strong": "amanecer"
                   },
-                  " (I´m lazy)."
+                  " ",
+                  {
+                    "strong": "(dawn)"
+                  },
+                  "."
                 ],
-                "audio": "audio/caminar/condicional/condicional/example-01-v2.mp3"
+                "audio": "audio/caminar/condicional/condicional/example-01.mp3"
               },
               {
                 "text": [
@@ -1447,9 +2067,17 @@
                   },
                   " ",
                   {
-                    "strong": "al atardecer (sunset)"
+                    "strong": "al"
                   },
-                  ", pero estás cansado después del trabajo."
+                  " ",
+                  {
+                    "strong": "atardecer"
+                  },
+                  " ",
+                  {
+                    "strong": "(sunset)"
+                  },
+                  "."
                 ],
                 "audio": "audio/caminar/condicional/condicional/example-02.mp3"
               },
@@ -1461,9 +2089,17 @@
                   },
                   " ",
                   {
-                    "strong": "después del desayuno"
+                    "strong": "después"
                   },
-                  ", pero tiene que trabajar."
+                  " ",
+                  {
+                    "strong": "del"
+                  },
+                  " ",
+                  {
+                    "strong": "desayuno"
+                  },
+                  "."
                 ],
                 "audio": "audio/caminar/condicional/condicional/example-03.mp3"
               },
@@ -1475,9 +2111,21 @@
                   },
                   " ",
                   {
-                    "strong": "antes de la cena"
+                    "strong": "antes"
                   },
-                  ", pero tenemos que cocinar."
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "cena"
+                  },
+                  "."
                 ],
                 "audio": "audio/caminar/condicional/condicional/example-04.mp3"
               },
@@ -1489,9 +2137,16 @@
                   },
                   " ",
                   {
-                    "strong": "antes de dormir"
+                    "strong": "antes"
                   },
-                  ", pero se acuestan temprano (they go to bed early)."
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "dormir."
+                  }
                 ],
                 "audio": "audio/caminar/condicional/condicional/example-05.mp3"
               }
@@ -1510,75 +2165,122 @@
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "yo camine"
+                    "em": "yo"
                   },
-                  " en ",
+                  " ",
                   {
-                    "strong": "el bosque (forest)"
+                    "em": "camine"
                   },
-                  " esta tarde."
+                  " en el ",
+                  {
+                    "strong": "bosque"
+                  },
+                  " ",
+                  {
+                    "strong": "(forest)."
+                  }
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-01-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-01.mp3"
               },
               {
                 "text": [
                   "Yo espero que ",
                   {
-                    "em": "tú camines"
+                    "em": "tú"
+                  },
+                  " ",
+                  {
+                    "em": "camines"
                   },
                   " ",
                   {
                     "strong": "rápidamente"
                   },
-                  " mañana en el ",
-                  {
-                    "strong": "campo de golf"
-                  },
                   "."
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-02-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-02.mp3"
               },
               {
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "él camine"
+                    "em": "él"
+                  },
+                  " ",
+                  {
+                    "em": "camine"
                   },
                   " en ",
                   {
-                    "strong": "la playa (beach)"
+                    "strong": "la"
                   },
-                  " el fin de semana."
+                  " ",
+                  {
+                    "strong": "playa"
+                  },
+                  " ",
+                  {
+                    "strong": "(beach)"
+                  },
+                  "."
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-03-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-03.mp3"
               },
               {
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "nosotros caminemos"
+                    "em": "nosotros"
                   },
                   " ",
                   {
-                    "strong": "al amanecer (dawn)"
+                    "em": "caminemos"
                   },
-                  " todos los días."
+                  " ",
+                  {
+                    "strong": "al"
+                  },
+                  " ",
+                  {
+                    "strong": "amanecer"
+                  },
+                  " ",
+                  {
+                    "strong": "(dawn)"
+                  },
+                  {
+                    "em": "."
+                  }
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-04-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-04.mp3"
               },
               {
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "ellos caminen"
+                    "em": "ellos"
                   },
                   " ",
                   {
-                    "strong": "al atardecer (sunset)"
+                    "em": "caminen"
                   },
-                  " después del trabajo."
+                  " ",
+                  {
+                    "strong": "al"
+                  },
+                  " ",
+                  {
+                    "strong": "atardecer"
+                  },
+                  " ",
+                  {
+                    "strong": "(sunset)"
+                  },
+                  {
+                    "em": "."
+                  }
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-05-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-presente/example-05.mp3"
               }
             ]
           },
@@ -1590,71 +2292,119 @@
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "yo caminara"
+                    "em": "yo"
                   },
                   " ",
                   {
-                    "strong": "lentamente"
+                    "em": "caminara"
                   },
-                  " ayer por la mañana (yesterday morning)."
+                  " ",
+                  {
+                    "strong": "lentamente."
+                  }
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-01-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-01.mp3"
               },
               {
                 "text": [
                   "Yo esperé que ",
                   {
-                    "em": "tú caminaras"
+                    "em": "tú"
                   },
                   " ",
                   {
-                    "strong": "muy rápidamente"
+                    "em": "caminaras"
                   },
-                  " ayer en el parque."
+                  " ",
+                  {
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "rápidamente"
+                  },
+                  "."
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-02-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-02.mp3"
               },
               {
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "él caminara"
+                    "em": "él"
+                  },
+                  " ",
+                  {
+                    "em": "caminara"
                   },
                   " en ",
                   {
-                    "strong": "la acera (sidewalk)"
+                    "strong": "la"
                   },
-                  " ayer por la tarde."
+                  " ",
+                  {
+                    "strong": "acera"
+                  },
+                  " ",
+                  {
+                    "strong": "(sidewalk)"
+                  },
+                  "."
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-03-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-03.mp3"
               },
               {
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "nosotros camináramos"
+                    "em": "nosotros"
                   },
                   " ",
                   {
-                    "strong": "por la noche"
+                    "em": "camináramos"
                   },
-                  " anoche (last night)."
+                  " ",
+                  {
+                    "strong": "por"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "noche."
+                  }
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-04-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-04.mp3"
               },
               {
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "ellos caminaran"
+                    "em": "ellos"
                   },
                   " ",
                   {
-                    "strong": "en la montaña"
+                    "em": "caminaran"
                   },
-                  " el mes pasado en Colorado."
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "montaña"
+                  },
+                  {
+                    "em": "."
+                  }
                 ],
-                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-05-v2.mp3"
+                "audio": "audio/caminar/subjuntivo/subjuntivo-pasado/example-05.mp3"
               }
             ]
           }
@@ -1673,7 +2423,7 @@
                   {
                     "em": "Camina"
                   },
-                  " (tú) ",
+                  " ",
                   {
                     "strong": "rápidamente"
                   },
@@ -1685,11 +2435,19 @@
                 "text": [
                   "¡",
                   {
-                    "em": "Caminemos"
+                    "em": "Caminemo"
                   },
-                  " (nosotros) en ",
+                  "s (nosotros) en ",
                   {
-                    "strong": "la acera (sidewalk)"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "acera"
+                  },
+                  " ",
+                  {
+                    "strong": "(sidewalk)"
                   },
                   "!"
                 ],
@@ -1703,7 +2461,11 @@
                   },
                   " por ",
                   {
-                    "strong": "la mañana"
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "mañana"
                   },
                   "!"
                 ],
@@ -1719,9 +2481,13 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No camines"
+                    "em": "No"
                   },
-                  " (tú) ",
+                  " ",
+                  {
+                    "em": "camines"
+                  },
+                  " ",
                   {
                     "strong": "lentamente"
                   },
@@ -1733,11 +2499,23 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No caminemos"
+                    "em": "No"
                   },
-                  " (nosotros) en ",
+                  " ",
                   {
-                    "strong": "el bosque (forest)"
+                    "em": "caminemos"
+                  },
+                  " en ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "bosque"
+                  },
+                  " ",
+                  {
+                    "strong": "(forest)"
                   },
                   "!"
                 ],
@@ -1747,11 +2525,15 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No caminen"
+                    "em": "No"
                   },
-                  " (ustedes) ",
+                  " ",
                   {
-                    "strong": "muy rápidamente"
+                    "em": "caminen"
+                  },
+                  " muy ",
+                  {
+                    "strong": "rápidamente"
                   },
                   "!"
                 ],
@@ -1770,11 +2552,33 @@
           "translation": "the road / the path",
           "example": {
             "text": [
-              "En el bosque (forest) hay muchos ",
               {
-                "strong": "CAMINOS"
+                "strong": "En"
               },
-              "."
+              " ",
+              {
+                "strong": "el"
+              },
+              " ",
+              {
+                "strong": "bosque"
+              },
+              " ",
+              {
+                "strong": "(forest)"
+              },
+              " ",
+              {
+                "strong": "hay"
+              },
+              " ",
+              {
+                "strong": "muchos"
+              },
+              " ",
+              {
+                "strong": "CAMINOS."
+              }
             ],
             "audio": "audio/caminar/related-words/example-01.mp3"
           }
@@ -1784,11 +2588,41 @@
           "translation": "the walk",
           "example": {
             "text": [
-              "Diana y Mike dan una ",
+              {
+                "strong": "Diana"
+              },
+              " ",
+              {
+                "strong": "y"
+              },
+              " ",
+              {
+                "strong": "Mike"
+              },
+              " ",
+              {
+                "strong": "dan"
+              },
+              " ",
+              {
+                "strong": "una"
+              },
+              " ",
               {
                 "strong": "CAMINATA"
               },
-              " por el parque."
+              " ",
+              {
+                "strong": "por"
+              },
+              " ",
+              {
+                "strong": "el"
+              },
+              " ",
+              {
+                "strong": "parque."
+              }
             ],
             "audio": "audio/caminar/related-words/example-02.mp3"
           }
@@ -1806,11 +2640,37 @@
           ],
           "example": {
             "text": [
-              "Diana camina mucho. ¡Diana es una excelente ",
               {
-                "strong": "CAMINANTE"
+                "strong": "Diana"
               },
-              "!"
+              " ",
+              {
+                "strong": "camina"
+              },
+              " ",
+              {
+                "strong": "mucho."
+              },
+              " ",
+              {
+                "strong": "¡Diana"
+              },
+              " ",
+              {
+                "strong": "es"
+              },
+              " ",
+              {
+                "strong": "una"
+              },
+              " ",
+              {
+                "strong": "excelente"
+              },
+              " ",
+              {
+                "strong": "CAMINANTE!"
+              }
             ],
             "audio": "audio/caminar/related-words/example-03.mp3"
           }
@@ -1822,7 +2682,6 @@
     "time_groups": [
       {
         "time": "Presente",
-        "topic": "¿Qué cantamos?",
         "tenses": [
           {
             "title": "Presente",
@@ -1850,9 +2709,8 @@
                   },
                   " ",
                   {
-                    "strong": "pop"
-                  },
-                  "."
+                    "strong": "pop."
+                  }
                 ],
                 "audio": "audio/cantar/presente/presente/example-02.mp3"
               },
@@ -1922,7 +2780,11 @@
                 "text": [
                   "Yo ",
                   {
-                    "em": "estoy cantando"
+                    "em": "estoy"
+                  },
+                  " ",
+                  {
+                    "em": "cantando"
                   },
                   " ",
                   {
@@ -1936,7 +2798,11 @@
                 "text": [
                   "Tú ",
                   {
-                    "em": "estás cantando"
+                    "em": "estás"
+                  },
+                  " ",
+                  {
+                    "em": "cantando"
                   },
                   " ",
                   {
@@ -1950,7 +2816,11 @@
                 "text": [
                   "Él ",
                   {
-                    "em": "está cantando"
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "cantando"
                   },
                   " ",
                   {
@@ -1964,7 +2834,11 @@
                 "text": [
                   "Él ",
                   {
-                    "em": "está cantando"
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "cantando"
                   },
                   " ",
                   {
@@ -1978,7 +2852,11 @@
                 "text": [
                   "Nosotros ",
                   {
-                    "em": "estamos cantando"
+                    "em": "estamos"
+                  },
+                  " ",
+                  {
+                    "em": "cantando"
                   },
                   " ",
                   {
@@ -1992,7 +2870,11 @@
                 "text": [
                   "Ellos ",
                   {
-                    "em": "están cantando"
+                    "em": "están"
+                  },
+                  " ",
+                  {
+                    "em": "cantando"
                   },
                   " ",
                   {
@@ -2004,11 +2886,11 @@
               }
             ]
           }
-        ]
+        ],
+        "topic": "¿Qué cantamos?"
       },
       {
         "time": "Pasado",
-        "topic": "¿Dónde cantamos?",
         "tenses": [
           {
             "title": "Pretérito",
@@ -2022,7 +2904,11 @@
                   },
                   " en ",
                   {
-                    "strong": "el teatro"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "teatro"
                   },
                   " anoche (last night)."
                 ],
@@ -2036,7 +2922,19 @@
                   },
                   " en ",
                   {
-                    "strong": "el musical de Broadway"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "musical"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "Broadway"
                   },
                   " ayer."
                 ],
@@ -2064,7 +2962,15 @@
                   },
                   " ",
                   {
-                    "strong": "en un show"
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "show"
                   },
                   " la semana pasada."
                 ],
@@ -2078,7 +2984,11 @@
                   },
                   " en ",
                   {
-                    "strong": "un recital"
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "recital"
                   },
                   " el año pasado."
                 ],
@@ -2094,11 +3004,19 @@
                 "text": [
                   "Yo ",
                   {
-                    "em": "he cantado"
+                    "em": "he"
+                  },
+                  " ",
+                  {
+                    "em": "cantado"
                   },
                   " en ",
                   {
-                    "strong": "un teatro"
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "teatro"
                   },
                   "."
                 ],
@@ -2108,13 +3026,24 @@
                 "text": [
                   "Tú ",
                   {
-                    "em": "has cantado"
+                    "em": "has"
+                  },
+                  " ",
+                  {
+                    "em": "cantado"
                   },
                   " en ",
                   {
-                    "strong": "un coro (chorus)"
+                    "strong": "un"
                   },
-                  "."
+                  " ",
+                  {
+                    "strong": "coro"
+                  },
+                  " ",
+                  {
+                    "strong": "(chorus)."
+                  }
                 ],
                 "audio": "audio/cantar/pasado/preterito-perfecto/example-02.mp3"
               },
@@ -2122,11 +3051,19 @@
                 "text": [
                   "Él ",
                   {
-                    "em": "ha cantado"
+                    "em": "ha"
+                  },
+                  " ",
+                  {
+                    "em": "cantado"
                   },
                   " en ",
                   {
-                    "strong": "el concierto"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "concierto"
                   },
                   "."
                 ],
@@ -2136,11 +3073,19 @@
                 "text": [
                   "Nosotros ",
                   {
-                    "em": "hemos cantado"
+                    "em": "hemos"
+                  },
+                  " ",
+                  {
+                    "em": "cantado"
                   },
                   " en ",
                   {
-                    "strong": "un show"
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "show"
                   },
                   "."
                 ],
@@ -2150,11 +3095,19 @@
                 "text": [
                   "Ellos ",
                   {
-                    "em": "han cantado"
+                    "em": "han"
+                  },
+                  " ",
+                  {
+                    "em": "cantado"
                   },
                   " en ",
                   {
-                    "strong": "un recital"
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "recital"
                   },
                   "."
                 ],
@@ -2174,7 +3127,11 @@
                   },
                   " en ",
                   {
-                    "strong": "el coral de la iglesia"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "corales"
                   },
                   " cuando era niña (when I was a child)."
                 ],
@@ -2188,7 +3145,7 @@
                   },
                   " en ",
                   {
-                    "strong": "los shows de la escuela"
+                    "strong": "shows"
                   },
                   " cuando eras niño (when you were a child)."
                 ],
@@ -2202,7 +3159,7 @@
                   },
                   " en ",
                   {
-                    "strong": "los recitales"
+                    "strong": "recitales"
                   },
                   " cuando era estudiante (when she was a student)."
                 ],
@@ -2216,7 +3173,23 @@
                   },
                   " ",
                   {
-                    "strong": "en un musical de Broadway"
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "musical"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "Broadway"
                   },
                   " cuando éramos jóvenes (when we were young)."
                 ],
@@ -2230,7 +3203,11 @@
                   },
                   " en ",
                   {
-                    "strong": "un teatro"
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "teatro"
                   },
                   " cuando eran adolescentes (when they were adolescents)."
                 ],
@@ -2238,11 +3215,11 @@
               }
             ]
           }
-        ]
+        ],
+        "topic": "¿Dónde cantamos?"
       },
       {
         "time": "Futuro",
-        "topic": "¿Qué tipos de canciones cantamos?",
         "tenses": [
           {
             "title": "Futuro",
@@ -2256,7 +3233,19 @@
                   },
                   " ",
                   {
-                    "strong": "una canción de amor"
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "amor"
                   },
                   " esta noche (tonight)."
                 ],
@@ -2270,7 +3259,19 @@
                   },
                   " ",
                   {
-                    "strong": "una canción de niños"
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "niños"
                   },
                   " mañana."
                 ],
@@ -2284,7 +3285,19 @@
                   },
                   " ",
                   {
-                    "strong": "una canción de Navidad"
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "Navidad"
                   },
                   " la próxima Navidad."
                 ],
@@ -2298,7 +3311,15 @@
                   },
                   " ",
                   {
-                    "strong": "el himno nacional"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "himno"
+                  },
+                  " ",
+                  {
+                    "strong": "nacional"
                   },
                   " la próxima semana."
                 ],
@@ -2312,15 +3333,27 @@
                   },
                   " ",
                   {
-                    "strong": "una canción religiosa"
+                    "strong": "una"
                   },
-                  " el próximo mes."
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "religiosa"
+                  },
+                  " el próximo mes",
+                  {
+                    "strong": "."
+                  }
                 ],
                 "audio": "audio/cantar/futuro/futuro/example-05.mp3"
               }
             ]
           }
-        ]
+        ],
+        "topic": "¿Qué tipos de canciones cantamos?"
       },
       {
         "time": "Condicional",
@@ -2337,9 +3370,21 @@
                   },
                   " ",
                   {
-                    "strong": "una canción de amor"
+                    "strong": "una"
                   },
-                  ", pero no tengo novia."
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "amor"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/condicional/condicional/example-01.mp3"
               },
@@ -2351,9 +3396,21 @@
                   },
                   " ",
                   {
-                    "strong": "una canción de niños"
+                    "strong": "una"
                   },
-                  ", pero no conoces ninguna (you don’t know any)."
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "niños"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/condicional/condicional/example-02.mp3"
               },
@@ -2365,9 +3422,17 @@
                   },
                   " una ",
                   {
-                    "strong": "canción de Navidad"
+                    "strong": "canción"
                   },
-                  ", pero no celebra la Navidad."
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "Navidad"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/condicional/condicional/example-03.mp3"
               },
@@ -2379,9 +3444,17 @@
                   },
                   " ",
                   {
-                    "strong": "el himno nacional"
+                    "strong": "el"
                   },
-                  ", pero no conocemos las palabras."
+                  " ",
+                  {
+                    "strong": "himno"
+                  },
+                  " ",
+                  {
+                    "strong": "nacional"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/condicional/condicional/example-04.mp3"
               },
@@ -2393,9 +3466,16 @@
                   },
                   " ",
                   {
-                    "strong": "una canción religiosa"
+                    "strong": "una"
                   },
-                  ", pero no son religiosos."
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "religiosa."
+                  }
                 ],
                 "audio": "audio/cantar/condicional/condicional/example-05.mp3"
               }
@@ -2414,13 +3494,17 @@
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "yo cante"
+                    "em": "yo"
+                  },
+                  " ",
+                  {
+                    "em": "cante"
                   },
                   " ",
                   {
                     "strong": "ópera"
                   },
-                  " en el futuro."
+                  "."
                 ],
                 "audio": "audio/cantar/subjuntivo/subjuntivo-presente/example-01.mp3"
               },
@@ -2428,13 +3512,33 @@
                 "text": [
                   "Yo espero que ",
                   {
-                    "em": "tú cantes"
+                    "em": "tú"
                   },
                   " ",
                   {
-                    "strong": "en el musical de Broadway"
+                    "em": "cantes"
                   },
-                  " el próximo año."
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "musical"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "Broadway"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/subjuntivo/subjuntivo-presente/example-02.mp3"
               },
@@ -2442,41 +3546,89 @@
                 "text": [
                   "Tú esperas que ",
                   {
-                    "em": "él cante"
-                  },
-                  " una ",
-                  {
-                    "strong": "canción de niños"
-                  },
-                  " esta noche (tonight)."
-                ],
-                "audio": "audio/cantar/subjuntivo/subjuntivo-presente/example-03-v2.mp3"
-              },
-              {
-                "text": [
-                  "Tú esperas que ",
-                  {
-                    "em": "nosotros cantemos"
-                  },
-                  " en el ",
-                  {
-                    "strong": "recital"
-                  },
-                  " el próximo mes."
-                ],
-                "audio": "audio/cantar/subjuntivo/subjuntivo-presente/example-04-v2.mp3"
-              },
-              {
-                "text": [
-                  "Tú esperas que ",
-                  {
-                    "em": "ellos canten"
+                    "em": "él"
                   },
                   " ",
                   {
-                    "strong": "en la ópera de Nueva York"
+                    "em": "cante"
                   },
-                  " en 2028."
+                  " una ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "niños"
+                  },
+                  "."
+                ],
+                "audio": "audio/cantar/subjuntivo/subjuntivo-presente/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "nosotros"
+                  },
+                  " ",
+                  {
+                    "em": "cantemos"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "recital"
+                  },
+                  "."
+                ],
+                "audio": "audio/cantar/subjuntivo/subjuntivo-presente/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "ellos"
+                  },
+                  " ",
+                  {
+                    "em": "canten"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "ópera"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "Nueva"
+                  },
+                  " ",
+                  {
+                    "strong": "York"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/subjuntivo/subjuntivo-presente/example-05.mp3"
               }
@@ -2490,13 +3642,25 @@
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "yo cantara"
+                    "em": "yo"
                   },
                   " ",
                   {
-                    "strong": "una canción religiosa"
+                    "em": "cantara"
                   },
-                  " ayer."
+                  " ",
+                  {
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "religiosa"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/subjuntivo/subjuntivo-pasado/example-01.mp3"
               },
@@ -2504,27 +3668,59 @@
                 "text": [
                   "Yo esperé que ",
                   {
-                    "em": "tú cantaras"
+                    "em": "tú"
                   },
                   " ",
                   {
-                    "strong": "una canción de Navidad"
+                    "em": "cantaras"
                   },
-                  " el año pasado."
+                  " ",
+                  {
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "Navidad"
+                  },
+                  "."
                 ],
-                "audio": "audio/cantar/subjuntivo/subjuntivo-pasado/example-02-v2.mp3"
+                "audio": "audio/cantar/subjuntivo/subjuntivo-pasado/example-02.mp3"
               },
               {
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "él cantara"
+                    "em": "él"
                   },
                   " ",
                   {
-                    "strong": "una canción de amor"
+                    "em": "cantara"
                   },
-                  " el mes pasado en San Valentín."
+                  " ",
+                  {
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "canción"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "amor"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/subjuntivo/subjuntivo-pasado/example-03.mp3"
               },
@@ -2532,13 +3728,25 @@
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "nosotros cantáramos"
+                    "em": "nosotros"
                   },
-                  " en ",
+                  " ",
                   {
-                    "strong": "el coro"
+                    "em": "cantáramos"
                   },
-                  " el año pasado."
+                  " ",
+                  {
+                    "em": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "coro"
+                  },
+                  "."
                 ],
                 "audio": "audio/cantar/subjuntivo/subjuntivo-pasado/example-04.mp3"
               },
@@ -2546,13 +3754,35 @@
                 "text": [
                   "Tú esperaste que ",
                   {
-                    "em": "ellos cantaran"
+                    "em": "ellos"
                   },
                   " ",
                   {
-                    "strong": "en el concierto de jazz"
+                    "em": "cantaran"
                   },
-                  " el verano pasado (last summer)."
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "concierto"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "jazz"
+                  },
+                  {
+                    "em": "."
+                  }
                 ],
                 "audio": "audio/cantar/subjuntivo/subjuntivo-pasado/example-05.mp3"
               }
@@ -2573,9 +3803,17 @@
                   {
                     "em": "Canta"
                   },
-                  " (tú) ",
+                  " ",
                   {
-                    "strong": "el himno nacional"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "himno"
+                  },
+                  " ",
+                  {
+                    "strong": "nacional"
                   },
                   "!"
                 ],
@@ -2585,11 +3823,15 @@
                 "text": [
                   "¡",
                   {
-                    "em": "Cantemos"
+                    "em": "Cantemo"
                   },
-                  " (nosotros) en ",
+                  "s en ",
                   {
-                    "strong": "el coro de la iglesia"
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "coro"
                   },
                   "!"
                 ],
@@ -2603,7 +3845,7 @@
                   },
                   " ",
                   {
-                    "strong": "canciones de rock"
+                    "strong": "rock"
                   },
                   "!"
                 ],
@@ -2619,13 +3861,25 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No cantes"
+                    "em": "No"
+                  },
+                  " ",
+                  {
+                    "em": "cantes"
                   },
                   " (tú) ",
                   {
-                    "strong": "canciones de amor"
+                    "strong": "canciones"
                   },
-                  "! Son tristes."
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "amor"
+                  },
+                  "!"
                 ],
                 "audio": "audio/cantar/imperativo/negativo/example-01.mp3"
               },
@@ -2633,13 +3887,17 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No cantemos"
+                    "em": "No"
                   },
-                  " (nosotros) ",
+                  " ",
+                  {
+                    "em": "cantemos"
+                  },
+                  " ",
                   {
                     "strong": "ópera"
                   },
-                  "! No tenemos talento."
+                  "!"
                 ],
                 "audio": "audio/cantar/imperativo/negativo/example-02.mp3"
               },
@@ -2647,11 +3905,23 @@
                 "text": [
                   "¡",
                   {
-                    "em": "No canten"
+                    "em": "No"
                   },
-                  " (ustedes) ",
+                  " ",
                   {
-                    "strong": "en el coro"
+                    "em": "canten"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "coro"
                   },
                   "!"
                 ],
@@ -2671,7 +3941,11 @@
           "example": {
             "text": [
               {
-                "strong": "EL CANTO"
+                "strong": "EL"
+              },
+              " ",
+              {
+                "strong": "CANTO"
               },
               " de las aves es precioso."
             ],
@@ -2684,7 +3958,11 @@
           "example": {
             "text": [
               {
-                "strong": "LA CANCIÓN"
+                "strong": "LA"
+              },
+              " ",
+              {
+                "strong": "CANCIÓN"
               },
               " “Let it be” es de los Beatles."
             ],
@@ -2711,11 +3989,2451 @@
           "example": {
             "text": [
               {
-                "strong": "LA CANTANTE"
+                "strong": "LA"
+              },
+              " ",
+              {
+                "strong": "CANTANTE"
               },
               " Madonna es la reina del pop."
             ],
             "audio": "audio/cantar/related-words/example-04.mp3"
+          }
+        }
+      ]
+    }
+  },
+  "comprar": {
+    "time_groups": [
+      {
+        "time": "Presente",
+        "tenses": [
+          {
+            "title": "Presente",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "compro"
+                  },
+                  " en el ",
+                  {
+                    "strong": "centro"
+                  },
+                  " ",
+                  {
+                    "strong": "comercial"
+                  },
+                  " ",
+                  {
+                    "strong": "(mall"
+                  },
+                  " ",
+                  {
+                    "strong": "/"
+                  },
+                  " ",
+                  {
+                    "strong": "shopping"
+                  },
+                  " ",
+                  {
+                    "strong": "center)"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/presente/presente/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "compras"
+                  },
+                  " en la ",
+                  {
+                    "strong": "tienda."
+                  }
+                ],
+                "audio": "audio/comprar/presente/presente/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "compra"
+                  },
+                  " en el ",
+                  {
+                    "strong": "supermercado"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/presente/presente/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "compramos"
+                  },
+                  " en el ",
+                  {
+                    "strong": "mercado"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/presente/presente/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "compran"
+                  },
+                  " en la ",
+                  {
+                    "strong": "farmacia"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/presente/presente/example-05.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Presente progresivo",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "estoy"
+                  },
+                  " ",
+                  {
+                    "em": "comprando"
+                  },
+                  " en el ",
+                  {
+                    "strong": "centro"
+                  },
+                  " ",
+                  {
+                    "strong": "comercial"
+                  },
+                  " en este momento."
+                ],
+                "audio": "audio/comprar/presente/presente-progresivo/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "estás"
+                  },
+                  " ",
+                  {
+                    "em": "comprando"
+                  },
+                  " en la ",
+                  {
+                    "strong": "tienda"
+                  },
+                  " en este momento",
+                  {
+                    "strong": "."
+                  }
+                ],
+                "audio": "audio/comprar/presente/presente-progresivo/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "comprando"
+                  },
+                  " en el ",
+                  {
+                    "strong": "supermercado"
+                  },
+                  " en este momento."
+                ],
+                "audio": "audio/comprar/presente/presente-progresivo/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "estamos"
+                  },
+                  " ",
+                  {
+                    "em": "comprando"
+                  },
+                  " en el ",
+                  {
+                    "strong": "mercado"
+                  },
+                  " en este momento."
+                ],
+                "audio": "audio/comprar/presente/presente-progresivo/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "están"
+                  },
+                  " ",
+                  {
+                    "em": "comprando"
+                  },
+                  " en la ",
+                  {
+                    "strong": "farmacia"
+                  },
+                  " en este momento."
+                ],
+                "audio": "audio/comprar/presente/presente-progresivo/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Pasado",
+        "tenses": [
+          {
+            "title": "Pretérito",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "compré"
+                  },
+                  " ",
+                  {
+                    "strong": "alimentos"
+                  },
+                  " ayer",
+                  {
+                    "strong": "."
+                  }
+                ],
+                "audio": "audio/comprar/pasado/preterito/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "compraste"
+                  },
+                  " ",
+                  {
+                    "strong": "productos"
+                  },
+                  " ",
+                  {
+                    "strong": "para"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "baño"
+                  },
+                  " antes de ayer."
+                ],
+                "audio": "audio/comprar/pasado/preterito/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Ella ",
+                  {
+                    "em": "compró"
+                  },
+                  " ",
+                  {
+                    "strong": "productos"
+                  },
+                  " ",
+                  {
+                    "strong": "para"
+                  },
+                  " ",
+                  {
+                    "strong": "limpiar"
+                  },
+                  " la casa ayer."
+                ],
+                "audio": "audio/comprar/pasado/preterito/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "compró"
+                  },
+                  " ",
+                  {
+                    "strong": "ropa"
+                  },
+                  " la semana pasada."
+                ],
+                "audio": "audio/comprar/pasado/preterito/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "compramos"
+                  },
+                  " ",
+                  {
+                    "strong": "zapatos"
+                  },
+                  " el fin de semana pasado."
+                ],
+                "audio": "audio/comprar/pasado/preterito/example-05.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "compraron"
+                  },
+                  " ",
+                  {
+                    "strong": "medicinas"
+                  },
+                  " el mes pasado."
+                ],
+                "audio": "audio/comprar/pasado/preterito/example-06.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Pretérito perfecto",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "he"
+                  },
+                  " ",
+                  {
+                    "em": "comprado"
+                  },
+                  " ",
+                  {
+                    "strong": "verduras."
+                  }
+                ],
+                "audio": "audio/comprar/pasado/preterito-perfecto/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "has"
+                  },
+                  " ",
+                  {
+                    "em": "comprado"
+                  },
+                  " ",
+                  {
+                    "strong": "crema"
+                  },
+                  " ",
+                  {
+                    "strong": "para"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "cuerpo"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/pasado/preterito-perfecto/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Ella ",
+                  {
+                    "em": "ha"
+                  },
+                  " ",
+                  {
+                    "em": "comprado"
+                  },
+                  " ",
+                  {
+                    "strong": "jabón"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/pasado/preterito-perfecto/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "ha"
+                  },
+                  " ",
+                  {
+                    "em": "comprado"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "abrigo"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/pasado/preterito-perfecto/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "hemos"
+                  },
+                  " ",
+                  {
+                    "em": "comprado"
+                  },
+                  " ",
+                  {
+                    "strong": "botas"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/pasado/preterito-perfecto/example-05.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "han"
+                  },
+                  " ",
+                  {
+                    "em": "comprado"
+                  },
+                  " ",
+                  {
+                    "strong": "vitaminas"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/pasado/preterito-perfecto/example-06.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Imperfecto",
+            "note": "(used to…)",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "compraba"
+                  },
+                  " ",
+                  {
+                    "strong": "dulces"
+                  },
+                  " cuando era niña (when I was a child)."
+                ],
+                "audio": "audio/comprar/pasado/imperfecto/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "comprabas"
+                  },
+                  " ",
+                  {
+                    "strong": "chocolates"
+                  },
+                  " cuando eras niña (when you were a child)."
+                ],
+                "audio": "audio/comprar/pasado/imperfecto/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Ella ",
+                  {
+                    "em": "compraba"
+                  },
+                  " ",
+                  {
+                    "strong": "mucha"
+                  },
+                  " ",
+                  {
+                    "strong": "ropa"
+                  },
+                  " cuando era estudiante. (when she was a student)"
+                ],
+                "audio": "audio/comprar/pasado/imperfecto/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "comprábamos"
+                  },
+                  " ",
+                  {
+                    "strong": "cerveza"
+                  },
+                  " cuando éramos jóvenes (when we were young)."
+                ],
+                "audio": "audio/comprar/pasado/imperfecto/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "compraban"
+                  },
+                  " ",
+                  {
+                    "strong": "libros"
+                  },
+                  " cuando eran jóvenes (when they were young)."
+                ],
+                "audio": "audio/comprar/pasado/imperfecto/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Futuro",
+        "tenses": [
+          {
+            "title": "Futuro",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "compraré"
+                  },
+                  " ",
+                  {
+                    "strong": "leche"
+                  },
+                  " mañana",
+                  {
+                    "strong": "."
+                  }
+                ],
+                "audio": "audio/comprar/futuro/futuro/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "comprarás"
+                  },
+                  " ",
+                  {
+                    "strong": "champú"
+                  },
+                  " mañana."
+                ],
+                "audio": "audio/comprar/futuro/futuro/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "comprará"
+                  },
+                  " ",
+                  {
+                    "strong": "jugo"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "naranja"
+                  },
+                  " pasado mañana (the day after tomorrow)."
+                ],
+                "audio": "audio/comprar/futuro/futuro/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "compraremos"
+                  },
+                  " ",
+                  {
+                    "strong": "suéteres"
+                  },
+                  " la próxima semana."
+                ],
+                "audio": "audio/comprar/futuro/futuro/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "comprarán"
+                  },
+                  " ",
+                  {
+                    "strong": "palos"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "golf"
+                  },
+                  " el próximo verano",
+                  {
+                    "strong": "."
+                  }
+                ],
+                "audio": "audio/comprar/futuro/futuro/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Condicional",
+        "tenses": [
+          {
+            "title": "Condicional",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "compraría"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "carro."
+                  }
+                ],
+                "audio": "audio/comprar/condicional/condicional/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "comprarías"
+                  },
+                  " ",
+                  {
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "bicicleta."
+                  }
+                ],
+                "audio": "audio/comprar/condicional/condicional/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Ella ",
+                  {
+                    "em": "compraría"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "apartamento"
+                  },
+                  " en Nueva York."
+                ],
+                "audio": "audio/comprar/condicional/condicional/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "compraríamos"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "cuadro"
+                  },
+                  " de Picasso."
+                ],
+                "audio": "audio/comprar/condicional/condicional/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "comprarían"
+                  },
+                  " ",
+                  {
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "casa"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/condicional/condicional/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Subjuntivo",
+        "tenses": [
+          {
+            "title": "Subjuntivo presente",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "yo"
+                  },
+                  " ",
+                  {
+                    "em": "compre"
+                  },
+                  " ",
+                  {
+                    "strong": "fruta."
+                  }
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-presente/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Yo espero que ",
+                  {
+                    "em": "tú"
+                  },
+                  " ",
+                  {
+                    "em": "compres"
+                  },
+                  " ",
+                  {
+                    "strong": "boletos"
+                  },
+                  " ",
+                  {
+                    "strong": "para"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "teatro"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-presente/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "él"
+                  },
+                  " ",
+                  {
+                    "em": "te"
+                  },
+                  " ",
+                  {
+                    "em": "compre"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "anillo"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-presente/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "nosotros"
+                  },
+                  " ",
+                  {
+                    "em": "compremos"
+                  },
+                  " ",
+                  {
+                    "strong": "flores"
+                  },
+                  {
+                    "em": "."
+                  }
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-presente/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "ellos"
+                  },
+                  " ",
+                  {
+                    "em": "compren"
+                  },
+                  " ",
+                  {
+                    "strong": "postre."
+                  }
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-presente/example-05.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Subjuntivo pasado",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Tú esperaste que ",
+                  {
+                    "em": "yo"
+                  },
+                  " ",
+                  {
+                    "em": "comprara"
+                  },
+                  " ",
+                  {
+                    "strong": "helado"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "café"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-pasado/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Yo esperé que ",
+                  {
+                    "em": "tú"
+                  },
+                  " ",
+                  {
+                    "em": "compraras"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "paraguas"
+                  },
+                  " (umbrella)."
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-pasado/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperaste que ",
+                  {
+                    "em": "él"
+                  },
+                  " ",
+                  {
+                    "em": "comprara"
+                  },
+                  " ",
+                  {
+                    "strong": "billetes"
+                  },
+                  " ",
+                  {
+                    "strong": "para"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "cine"
+                  },
+                  "."
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-pasado/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperaste que ",
+                  {
+                    "em": "nosotros"
+                  },
+                  " ",
+                  {
+                    "em": "compráramos"
+                  },
+                  " ",
+                  {
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "computadora"
+                  },
+                  {
+                    "em": "."
+                  }
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-pasado/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperaste que ",
+                  {
+                    "em": "ellos"
+                  },
+                  " ",
+                  {
+                    "em": "compraran"
+                  },
+                  " ",
+                  {
+                    "strong": "arroz"
+                  },
+                  {
+                    "em": "."
+                  }
+                ],
+                "audio": "audio/comprar/subjuntivo/subjuntivo-pasado/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Imperativo",
+        "tenses": [
+          {
+            "title": "Positivo",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "Compra"
+                  },
+                  " ",
+                  {
+                    "strong": "helado"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "café"
+                  },
+                  "!"
+                ],
+                "audio": "audio/comprar/imperativo/positivo/example-01.mp3"
+              },
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "Compremos"
+                  },
+                  " ",
+                  {
+                    "strong": "una"
+                  },
+                  " ",
+                  {
+                    "strong": "casa"
+                  },
+                  "!"
+                ],
+                "audio": "audio/comprar/imperativo/positivo/example-02.mp3"
+              },
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "Compren"
+                  },
+                  " ",
+                  {
+                    "strong": "billetes"
+                  },
+                  " ",
+                  {
+                    "strong": "para"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "juego"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "hockey"
+                  },
+                  "!"
+                ],
+                "audio": "audio/comprar/imperativo/positivo/example-03.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Negativo",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "No"
+                  },
+                  " ",
+                  {
+                    "em": "compres"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "teléfono"
+                  },
+                  "!"
+                ],
+                "audio": "audio/comprar/imperativo/negativo/example-01.mp3"
+              },
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "No"
+                  },
+                  " ",
+                  {
+                    "em": "compremos"
+                  },
+                  " ",
+                  {
+                    "strong": "dulces"
+                  },
+                  "!"
+                ],
+                "audio": "audio/comprar/imperativo/negativo/example-02.mp3"
+              },
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "No"
+                  },
+                  " ",
+                  {
+                    "em": "compren"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "carro"
+                  },
+                  "!"
+                ],
+                "audio": "audio/comprar/imperativo/negativo/example-03.mp3"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "related_words": {
+      "title": "Palabras relacionadas (related words)",
+      "words": [
+        {
+          "term": "LA COMPRA",
+          "translation": "the purchase",
+          "example": {
+            "text": [
+              "El abogado revisó el contrato de ",
+              {
+                "strong": "LA"
+              },
+              " ",
+              {
+                "strong": "COMPRA"
+              },
+              " de la empresa."
+            ],
+            "audio": "audio/comprar/related-words/example-01.mp3"
+          }
+        },
+        {
+          "term": "EL COMPRADOR",
+          "translation": "the male buyer",
+          "example": {
+            "text": [
+              {
+                "strong": "EL"
+              },
+              " ",
+              {
+                "strong": "COMPRADOR"
+              },
+              " firmó el contrato."
+            ],
+            "audio": "audio/comprar/related-words/example-02.mp3"
+          }
+        },
+        {
+          "term": "LA COMPRADORA",
+          "translation": "the female Singer",
+          "example": {
+            "text": [
+              "Hay una ",
+              {
+                "strong": "COMPRADORA"
+              },
+              " interesada en la casa."
+            ],
+            "audio": "audio/comprar/related-words/example-03.mp3"
+          }
+        }
+      ]
+    }
+  },
+  "hablar": {
+    "time_groups": [
+      {
+        "time": "Presente",
+        "tenses": [
+          {
+            "title": "Presente",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "hablo"
+                  },
+                  " ",
+                  {
+                    "strong": "español"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "hablas"
+                  },
+                  " ",
+                  {
+                    "strong": "inglés."
+                  }
+                ],
+                "audio": "audio/hablar/presente/presente/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "habla"
+                  },
+                  " ",
+                  {
+                    "strong": "francés"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Ella ",
+                  {
+                    "em": "habla"
+                  },
+                  " ",
+                  {
+                    "strong": "mandarín"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "hablamos"
+                  },
+                  " ",
+                  {
+                    "strong": "árabe"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente/example-05.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "hablan"
+                  },
+                  " ",
+                  {
+                    "strong": "hebreo"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente/example-06.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Presente progresivo",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "estoy"
+                  },
+                  " ",
+                  {
+                    "em": "hablando"
+                  },
+                  " ",
+                  {
+                    "strong": "portugués"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente-progresivo/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "estás"
+                  },
+                  " ",
+                  {
+                    "em": "hablando"
+                  },
+                  " ",
+                  {
+                    "strong": "japonés."
+                  }
+                ],
+                "audio": "audio/hablar/presente/presente-progresivo/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "hablando"
+                  },
+                  " ",
+                  {
+                    "strong": "hindi"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente-progresivo/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "está"
+                  },
+                  " ",
+                  {
+                    "em": "hablando"
+                  },
+                  " ",
+                  {
+                    "strong": "alemán"
+                  },
+                  " ",
+                  {
+                    "strong": "(German)"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente-progresivo/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "estamos"
+                  },
+                  " ",
+                  {
+                    "em": "hablando"
+                  },
+                  " ",
+                  {
+                    "strong": "ruso"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente-progresivo/example-05.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "están"
+                  },
+                  " ",
+                  {
+                    "em": "hablando"
+                  },
+                  " ",
+                  {
+                    "strong": "suajili"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/presente/presente-progresivo/example-06.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Pasado",
+        "tenses": [
+          {
+            "title": "Pretérito",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "hablé"
+                  },
+                  " ",
+                  {
+                    "strong": "mucho"
+                  },
+                  " anoche",
+                  {
+                    "strong": "."
+                  }
+                ],
+                "audio": "audio/hablar/pasado/preterito/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "hablaste"
+                  },
+                  " ",
+                  {
+                    "strong": "poco"
+                  },
+                  " anoche."
+                ],
+                "audio": "audio/hablar/pasado/preterito/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Ella ",
+                  {
+                    "em": "habló"
+                  },
+                  " ",
+                  {
+                    "strong": "mal"
+                  },
+                  " de su amiga ayer."
+                ],
+                "audio": "audio/hablar/pasado/preterito/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "hablamos"
+                  },
+                  " ",
+                  {
+                    "strong": "bien"
+                  },
+                  " de nuestros colegas ayer."
+                ],
+                "audio": "audio/hablar/pasado/preterito/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "hablaron"
+                  },
+                  " ",
+                  {
+                    "strong": "por"
+                  },
+                  " ",
+                  {
+                    "strong": "mucho"
+                  },
+                  " ",
+                  {
+                    "strong": "tiempo"
+                  },
+                  " la semana pasada."
+                ],
+                "audio": "audio/hablar/pasado/preterito/example-05.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Pretérito perfecto",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "he"
+                  },
+                  " ",
+                  {
+                    "em": "hablado"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "negocios"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/pasado/preterito-perfecto/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "has"
+                  },
+                  " ",
+                  {
+                    "em": "hablado"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "política"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/pasado/preterito-perfecto/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "ha"
+                  },
+                  " ",
+                  {
+                    "em": "hablado"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "golf"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/pasado/preterito-perfecto/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "hemos"
+                  },
+                  " ",
+                  {
+                    "em": "hablado"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "historia"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/pasado/preterito-perfecto/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "han"
+                  },
+                  " ",
+                  {
+                    "em": "hablado"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "arte"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/pasado/preterito-perfecto/example-05.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Imperfecto",
+            "note": "(used to…)",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "hablaba"
+                  },
+                  " ",
+                  {
+                    "strong": "poco"
+                  },
+                  " cuando era niña (when I was a child)."
+                ],
+                "audio": "audio/hablar/pasado/imperfecto/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "hablabas"
+                  },
+                  " ",
+                  {
+                    "strong": "muy"
+                  },
+                  " ",
+                  {
+                    "strong": "alto"
+                  },
+                  " ",
+                  {
+                    "strong": "(very"
+                  },
+                  " ",
+                  {
+                    "strong": "loudly)"
+                  },
+                  " cuando eras niña (when you were a child)."
+                ],
+                "audio": "audio/hablar/pasado/imperfecto/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Ella ",
+                  {
+                    "em": "hablaba"
+                  },
+                  " ",
+                  {
+                    "strong": "francés"
+                  },
+                  " cuando era estudiante. (when she was a student)."
+                ],
+                "audio": "audio/hablar/pasado/imperfecto/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "hablábamos"
+                  },
+                  " ",
+                  {
+                    "strong": "chino"
+                  },
+                  " cuando éramos jóvenes (when we were young)."
+                ],
+                "audio": "audio/hablar/pasado/imperfecto/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "hablaban"
+                  },
+                  " ",
+                  {
+                    "strong": "árabe"
+                  },
+                  " cuando eran jóvenes (when they were young)."
+                ],
+                "audio": "audio/hablar/pasado/imperfecto/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Futuro",
+        "tenses": [
+          {
+            "title": "Futuro",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "hablaré"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "reunión"
+                  },
+                  " mañana",
+                  {
+                    "strong": "."
+                  }
+                ],
+                "audio": "audio/hablar/futuro/futuro/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "hablarás"
+                  },
+                  " ",
+                  {
+                    "strong": "por"
+                  },
+                  " ",
+                  {
+                    "strong": "teléfono"
+                  },
+                  " más tarde (later)."
+                ],
+                "audio": "audio/hablar/futuro/futuro/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Él ",
+                  {
+                    "em": "hablará"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "un"
+                  },
+                  " ",
+                  {
+                    "strong": "acto"
+                  },
+                  " ",
+                  {
+                    "strong": "oficial"
+                  },
+                  " la próxima semana."
+                ],
+                "audio": "audio/hablar/futuro/futuro/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "hablaremos"
+                  },
+                  " ",
+                  {
+                    "strong": "extensamente"
+                  },
+                  " el próximo fin de semana."
+                ],
+                "audio": "audio/hablar/futuro/futuro/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "hablarán"
+                  },
+                  " ",
+                  {
+                    "strong": "sobre"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "situación"
+                  },
+                  " ",
+                  {
+                    "strong": "política"
+                  },
+                  " en su próxima reunión",
+                  {
+                    "strong": "."
+                  }
+                ],
+                "audio": "audio/hablar/futuro/futuro/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Condicional",
+        "tenses": [
+          {
+            "title": "Condicional",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Yo ",
+                  {
+                    "em": "hablaría"
+                  },
+                  " ",
+                  {
+                    "strong": "para"
+                  },
+                  " ",
+                  {
+                    "strong": "expresar"
+                  },
+                  " ",
+                  {
+                    "strong": "mi"
+                  },
+                  " ",
+                  {
+                    "strong": "opinión"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/condicional/condicional/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Tú ",
+                  {
+                    "em": "hablarías"
+                  },
+                  " ",
+                  {
+                    "strong": "con"
+                  },
+                  " ",
+                  {
+                    "strong": "el"
+                  },
+                  " ",
+                  {
+                    "strong": "jefe"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/condicional/condicional/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Ella ",
+                  {
+                    "em": "hablaría"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "sus"
+                  },
+                  " ",
+                  {
+                    "strong": "planes"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/condicional/condicional/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Nosotros ",
+                  {
+                    "em": "hablaríamos"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "matrimonio"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/condicional/condicional/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Ellos ",
+                  {
+                    "em": "hablarían"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "francés."
+                  }
+                ],
+                "audio": "audio/hablar/condicional/condicional/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Subjuntivo",
+        "tenses": [
+          {
+            "title": "Subjuntivo presente",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "yo"
+                  },
+                  " ",
+                  {
+                    "em": "hable"
+                  },
+                  " ",
+                  {
+                    "strong": "más"
+                  },
+                  " ",
+                  {
+                    "strong": "alto"
+                  },
+                  " ",
+                  {
+                    "strong": "(louder)."
+                  }
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-presente/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Yo espero que ",
+                  {
+                    "em": "tú"
+                  },
+                  " ",
+                  {
+                    "em": "hables"
+                  },
+                  " ",
+                  {
+                    "strong": "español"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-presente/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "él"
+                  },
+                  " ",
+                  {
+                    "em": "te"
+                  },
+                  " ",
+                  {
+                    "em": "hable"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "amor"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-presente/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "nosotros"
+                  },
+                  " ",
+                  {
+                    "em": "hablemos"
+                  },
+                  " ",
+                  {
+                    "strong": "más"
+                  },
+                  " ",
+                  {
+                    "strong": "seriamente"
+                  },
+                  " ",
+                  {
+                    "strong": "(more"
+                  },
+                  " ",
+                  {
+                    "strong": "seriously)"
+                  },
+                  {
+                    "em": "."
+                  }
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-presente/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperas que ",
+                  {
+                    "em": "ellos"
+                  },
+                  " ",
+                  {
+                    "em": "hablen"
+                  },
+                  " ",
+                  {
+                    "strong": "alemán"
+                  },
+                  " ",
+                  {
+                    "strong": "(German)."
+                  }
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-presente/example-05.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Subjuntivo pasado",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "Tú esperaste que ",
+                  {
+                    "em": "yo"
+                  },
+                  " ",
+                  {
+                    "em": "hablara"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "español"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-pasado/example-01.mp3"
+              },
+              {
+                "text": [
+                  "Yo esperé que ",
+                  {
+                    "em": "tú"
+                  },
+                  " ",
+                  {
+                    "em": "hablaras"
+                  },
+                  " ",
+                  {
+                    "strong": "bien"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "mí."
+                  }
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-pasado/example-02.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperaste que ",
+                  {
+                    "em": "él"
+                  },
+                  " ",
+                  {
+                    "em": "hablara"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "golf"
+                  },
+                  "."
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-pasado/example-03.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperaste que ",
+                  {
+                    "em": "nosotros"
+                  },
+                  " ",
+                  {
+                    "em": "habláramos"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "negocios"
+                  },
+                  {
+                    "em": "."
+                  }
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-pasado/example-04.mp3"
+              },
+              {
+                "text": [
+                  "Tú esperaste que ",
+                  {
+                    "em": "ellos"
+                  },
+                  " ",
+                  {
+                    "em": "hablaran"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "verdad"
+                  },
+                  {
+                    "em": "."
+                  }
+                ],
+                "audio": "audio/hablar/subjuntivo/subjuntivo-pasado/example-05.mp3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "time": "Imperativo",
+        "tenses": [
+          {
+            "title": "Positivo",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "Habla"
+                  },
+                  " ",
+                  {
+                    "strong": "más"
+                  },
+                  " ",
+                  {
+                    "strong": "alto"
+                  },
+                  "!"
+                ],
+                "audio": "audio/hablar/imperativo/positivo/example-01.mp3"
+              },
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "Hablemos"
+                  },
+                  " ",
+                  {
+                    "strong": "español"
+                  },
+                  "!"
+                ],
+                "audio": "audio/hablar/imperativo/positivo/example-02.mp3"
+              },
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "Hablen"
+                  },
+                  " ",
+                  {
+                    "strong": "más"
+                  },
+                  " ",
+                  {
+                    "strong": "bajo"
+                  },
+                  "!"
+                ],
+                "audio": "audio/hablar/imperativo/positivo/example-03.mp3"
+              }
+            ]
+          },
+          {
+            "title": "Negativo",
+            "note": "",
+            "examples": [
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "No"
+                  },
+                  " ",
+                  {
+                    "em": "hablen"
+                  },
+                  " ",
+                  {
+                    "strong": "en"
+                  },
+                  " ",
+                  {
+                    "strong": "inglés"
+                  },
+                  "!"
+                ],
+                "audio": "audio/hablar/imperativo/negativo/example-01.mp3"
+              },
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "No"
+                  },
+                  " ",
+                  {
+                    "em": "hablemos"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "religión"
+                  },
+                  "!"
+                ],
+                "audio": "audio/hablar/imperativo/negativo/example-02.mp3"
+              },
+              {
+                "text": [
+                  "¡",
+                  {
+                    "em": "No"
+                  },
+                  " ",
+                  {
+                    "em": "hablen"
+                  },
+                  " ",
+                  {
+                    "strong": "mal"
+                  },
+                  " ",
+                  {
+                    "strong": "de"
+                  },
+                  " ",
+                  {
+                    "strong": "la"
+                  },
+                  " ",
+                  {
+                    "strong": "familia"
+                  },
+                  "!"
+                ],
+                "audio": "audio/hablar/imperativo/negativo/example-03.mp3"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "related_words": {
+      "title": "Palabras relacionadas (related words)",
+      "words": [
+        {
+          "term": "EL HABLA",
+          "translation": "the speech",
+          "example": {
+            "text": [
+              {
+                "strong": "Oscar"
+              },
+              " ",
+              {
+                "strong": "perdió"
+              },
+              " ",
+              {
+                "strong": "(lost)"
+              },
+              " ",
+              {
+                "strong": "EL"
+              },
+              " ",
+              {
+                "strong": "HABLA."
+              }
+            ],
+            "audio": "audio/hablar/related-words/example-01.mp3"
+          }
+        },
+        {
+          "term": "HABLADOR",
+          "translation": "talkative – male",
+          "example": {
+            "text": [
+              {
+                "strong": "Winston"
+              },
+              " ",
+              {
+                "strong": "Churchill"
+              },
+              " ",
+              {
+                "strong": "era"
+              },
+              " ",
+              {
+                "strong": "hablador."
+              }
+            ],
+            "audio": "audio/hablar/related-words/example-02.mp3"
+          }
+        },
+        {
+          "term": "HABLADORA",
+          "translation": "talkative – female",
+          "example": {
+            "text": [
+              {
+                "strong": "Las"
+              },
+              " ",
+              {
+                "strong": "mujeres"
+              },
+              " ",
+              {
+                "strong": "son"
+              },
+              " ",
+              {
+                "strong": "más"
+              },
+              " ",
+              {
+                "strong": "habladoras"
+              },
+              " ",
+              {
+                "strong": "que"
+              },
+              " ",
+              {
+                "strong": "los"
+              },
+              " ",
+              {
+                "strong": "hombres."
+              }
+            ],
+            "audio": "audio/hablar/related-words/example-03.mp3"
           }
         }
       ]

@@ -1,5 +1,11 @@
 {
     "terminaciones": {
-        "ar": ["bailar", "caminar", "cantar"]
+        "ar": [
+            "bailar",
+            "caminar",
+            "cantar",
+            "comprar",
+            "hablar"
+        ]
     }
 }
