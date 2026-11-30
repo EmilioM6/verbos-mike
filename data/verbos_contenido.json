@@ -331,11 +331,11 @@
     "contextos": {
       "subjuntivo": {
         "presente": {
-          "es": "Ella espera… que...",
+          "es": "Ella espera que...",
           "en": "She hopes that..."
         },
         "pretérito_imperfecto_ra": {
-          "es": "Ella esperó… que...",
+          "es": "Ella esperó que...",
           "en": "She hoped that..."
         }
       }
@@ -625,7 +625,7 @@
     "contextos": {
       "subjuntivo": {
         "presente": {
-          "es": "Ella espera… que...",
+          "es": "Ella espera que...",
           "en": "She hopes that..."
         },
         "pretérito_imperfecto_ra": {
