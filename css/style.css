@@ -213,6 +213,10 @@ body > h2 {
     color: rgb(250, 140, 6);
 }
 
+.verb-title-exact {
+    text-transform: none;
+}
+
 .verb-page-heading {
     display: flex;
     align-items: center;
@@ -223,6 +227,16 @@ body > h2 {
 .verb-page-heading .verb-title,
 .lesson .verb-page-heading .verb-title {
     margin: 0;
+}
+
+.verb-page-image {
+    width: 140px;
+    height: 140px;
+    flex: 0 0 auto;
+    object-fit: contain;
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 8px;
 }
 
 .lesson .verb-page-heading {
@@ -324,6 +338,26 @@ body > h2 {
     border-bottom: 1px solid #eee;
 }
 
+.conjugation-translation {
+    display: block;
+    margin-top: 3px;
+    color: #666;
+    font-size: 13px;
+}
+
+.conjugation-context {
+    display: block;
+    margin-top: 5px;
+    color: #555;
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: none;
+}
+
+.conjugation-context span {
+    display: block;
+}
+
 .conjugation-table th {
     width: 45%;
 
@@ -386,6 +420,11 @@ body > h2 {
 
     .verb-title {
         font-size: 30px;
+    }
+
+    .verb-page-image {
+        width: 120px;
+        height: 120px;
     }
 }
 

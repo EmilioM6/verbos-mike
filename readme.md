@@ -34,6 +34,14 @@ sentence.
 
 Verb translations live in `data/traducciones.json`.
 
+Optional verb-page images and English conjugation glosses live in
+`data/verbos_contenido.json`. Add a verb entry with an `imagen` path, an
+`imagen_alt` description, and `traducciones` grouped by conjugation type and
+tense. Each tense maps the same person keys used by `data/verbos.json` to its
+English translation. Optional `titulo`, `encabezados`, `contextos`, and
+`pronombres` fields can preserve a source document's exact page wording and
+examples; `ocultar_grupos` omits conjugation groups that should not appear.
+
 Run the site through a local web server so the browser can load its modules and
 JSON files. The GitHub Pages workflow deploys the repository root, including
 these asset folders.

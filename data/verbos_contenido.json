@@ -1,0 +1,153 @@
+{
+  "caminar": {
+    "imagen": "images/caminar.jpg",
+    "imagen_alt": "Illustration of a woman walking",
+    "titulo": "CAMINAR – TO WALK",
+    "ocultar_grupos": ["imperativo"],
+    "encabezados": {
+      "grupos": {
+        "presente": "PRESENTE - PRESENT",
+        "pasado": "PASADO - PAST",
+        "futuro": "FUTURO - FUTURE",
+        "condicional": "CONDICIONAL - CONDITIONAL",
+        "subjuntivo": "SUBJUNTIVO - SUBJUNCTIVE"
+      },
+      "tiempos": {
+        "indicativo": {
+          "presente": "PRESENTE – SIMPLE PRESENT",
+          "presente_progresivo": "PRESENTE PROGRESIVO – PRESENT PROGRESSIVE",
+          "pretérito_perfecto_simple": "PRETÉRITO – PRETERITE (Simple Past)",
+          "pretérito_perfecto_compuesto": "PASADO PERFECTO – PAST PERFECT",
+          "pretérito_imperfecto": "IMPERFECTO - IMPERFECT",
+          "futuro_simple": "FUTURO - FUTURE"
+        },
+        "condicional": {
+          "simple": "CONDICIONAL - CONDITIONAL"
+        },
+        "subjuntivo": {
+          "presente": "SUBJUNTIVO PRESENTE - PRESENT SUBJUNCTIVE",
+          "pretérito_imperfecto_ra": "SUBJUNTIVO PASADO - PAST SUBJUNCTIVE"
+        }
+      }
+    },
+    "contextos": {
+      "subjuntivo": {
+        "presente": {
+          "es": "Ella espera… que",
+          "en": "She hopes that"
+        },
+        "pretérito_imperfecto_ra": {
+          "es": "Ella esperó… que",
+          "en": "She hoped that"
+        }
+      }
+    },
+    "pronombres": {
+      "indicativo": {
+        "presente": {"3s": "Ella", "3p": "Ellos"},
+        "presente_progresivo": {"3s": "Él", "3p": "Ellas"},
+        "pretérito_perfecto_simple": {"3s": "Él", "3p": "Ellos"},
+        "pretérito_perfecto_compuesto": {"3s": "Él", "3p": "Ellas"},
+        "pretérito_imperfecto": {"3s": "Ella", "3p": "Ellos"},
+        "futuro_simple": {"3s": "Ella", "3p": "Ellos"}
+      },
+      "condicional": {
+        "simple": {"3s": "Él", "3p": "Ellos"}
+      },
+      "subjuntivo": {
+        "presente": {"3s": "Él", "3p": "Ellos"},
+        "pretérito_imperfecto_ra": {"3s": "Él", "3p": "Ellas"}
+      }
+    },
+    "traducciones": {
+      "indicativo": {
+        "presente": {
+          "1s": "I walk",
+          "2s": "You walk",
+          "3s": "She walks",
+          "1p": "We walk",
+          "2p": "You guys walk",
+          "3p": "They walk"
+        },
+        "presente_progresivo": {
+          "1s": "I am walking",
+          "2s": "You are walking",
+          "3s": "He is walking",
+          "1p": "We are walking",
+          "2p": "You guys are walking",
+          "3p": "They are walking"
+        },
+        "pretérito_perfecto_simple": {
+          "1s": "I walked",
+          "2s": "You walked",
+          "3s": "He walked",
+          "1p": "We walked",
+          "2p": "You guys walked",
+          "3p": "They walked"
+        },
+        "pretérito_perfecto_compuesto": {
+          "1s": "I have walked",
+          "2s": "You have walked",
+          "3s": "He has walked",
+          "1p": "We have walked",
+          "2p": "You guys have walked",
+          "3p": "They have walked"
+        },
+        "pretérito_imperfecto": {
+          "1s": "I used to walk",
+          "2s": "You used to walk",
+          "3s": "She used to walk",
+          "1p": "We used to walk",
+          "2p": "You guys used to walk",
+          "3p": "They used to walk"
+        },
+        "futuro_simple": {
+          "1s": "I will walk",
+          "2s": "You will walk",
+          "3s": "She will walk",
+          "1p": "We will walk",
+          "2p": "You guys will walk",
+          "3p": "They will walk"
+        }
+      },
+      "condicional": {
+        "simple": {
+          "1s": "I would walk",
+          "2s": "You would walk",
+          "3s": "He would walk",
+          "1p": "We would walk",
+          "2p": "You guys would walk",
+          "3p": "They would walk"
+        }
+      },
+      "subjuntivo": {
+        "presente": {
+          "1s": "I will walk",
+          "2s": "you will walk",
+          "3s": "he will walk",
+          "1p": "we will walk",
+          "2p": "you guys will walk",
+          "3p": "they will walk"
+        },
+        "pretérito_imperfecto_ra": {
+          "1s": "I walked",
+          "2s": "you walked",
+          "3s": "he walked",
+          "1p": "we walked",
+          "2p": "you guys walked",
+          "3p": "they walked"
+        }
+      },
+      "imperativo": {
+        "afirmativo": {
+          "2s": "You, walk!",
+          "2p": "You guys, walk!"
+        },
+        "negativo": {
+          "2s": "Don´t you walk!",
+          "2p": "Don´t you guys walk!"
+        }
+      }
+    }
+  }
+}

@@ -22,12 +22,24 @@ const conjugationNames = {
   negativo: "Negativo"
 };
 
-function createConjugationTable(data, title) {
+function createConjugationTable(data, title, formTranslations = {}, context, pronounOverrides = {}, captionTitle) {
   const table = document.createElement("table");
   table.classList.add("conjugation-table");
 
   const caption = document.createElement("caption");
-  caption.textContent = conjugationNames[title] ?? title;
+  caption.textContent = captionTitle ?? conjugationNames[title] ?? title;
+  if (context) {
+    const contextBlock = document.createElement("span");
+    contextBlock.classList.add("conjugation-context");
+    const spanishContext = document.createElement("span");
+    spanishContext.lang = "es";
+    spanishContext.textContent = context.es;
+    const englishContext = document.createElement("span");
+    englishContext.lang = "en";
+    englishContext.textContent = context.en;
+    contextBlock.append(spanishContext, englishContext);
+    caption.appendChild(contextBlock);
+  }
   table.appendChild(caption);
 
   for (const [key, pronoun] of pronouns) {
@@ -36,9 +48,17 @@ function createConjugationTable(data, title) {
     const row = document.createElement("tr");
     const pronounCell = document.createElement("th");
     pronounCell.scope = "row";
-    pronounCell.textContent = pronoun;
+    pronounCell.textContent = pronounOverrides[key] ?? pronoun;
     const conjugationCell = document.createElement("td");
-    conjugationCell.textContent = data[key];
+    const form = document.createElement("span");
+    form.textContent = data[key];
+    conjugationCell.appendChild(form);
+    if (formTranslations[key]) {
+      const translation = document.createElement("span");
+      translation.classList.add("conjugation-translation");
+      translation.textContent = formTranslations[key];
+      conjugationCell.appendChild(translation);
+    }
     row.append(pronounCell, conjugationCell);
     table.appendChild(row);
   }
@@ -46,7 +66,8 @@ function createConjugationTable(data, title) {
   return table;
 }
 
-function renderConjugationGroup(container, label, typeData, names) {
+function renderConjugationGroup(container, label, typeData, names, pageContent = {}, sectionName) {
+  if (pageContent.ocultar_grupos?.includes(label)) return;
   if (!Array.isArray(names)) {
     throw new Error(`Conjugation settings for “${label}” are missing.`);
   }
@@ -54,7 +75,7 @@ function renderConjugationGroup(container, label, typeData, names) {
 
   const heading = document.createElement("h2");
   heading.classList.add("group-title");
-  heading.textContent = label;
+  heading.textContent = pageContent.encabezados?.grupos?.[label] ?? label;
   container.appendChild(heading);
 
   for (const name of names) {
@@ -62,7 +83,14 @@ function renderConjugationGroup(container, label, typeData, names) {
     if (!conjugation || typeof conjugation !== "object") {
       throw new Error(`Conjugation “${name}” is missing from the verb data.`);
     }
-    container.appendChild(createConjugationTable(conjugation, name));
+    container.appendChild(createConjugationTable(
+      conjugation,
+      name,
+      pageContent.traducciones?.[sectionName]?.[name],
+      pageContent.contextos?.[sectionName]?.[name],
+      pageContent.pronombres?.[sectionName]?.[name],
+      pageContent.encabezados?.tiempos?.[sectionName]?.[name]
+    ));
   }
 }
 
@@ -72,11 +100,12 @@ export async function initializeConjugationsPage() {
 
   const error = document.getElementById("error-display");
   try {
-    const [verbs, config, translations, vocabularyConfig] = await Promise.all([
+    const [verbs, config, translations, vocabularyConfig, verbContent] = await Promise.all([
       loadJSON("verbos"),
       loadConfig("verbos_config"),
       loadJSON("traducciones"),
-      loadConfig("vocab_config").catch(() => null)
+      loadConfig("vocab_config").catch(() => null),
+      loadJSON("verbos_contenido")
     ]);
     const verb = new URLSearchParams(window.location.search).get("verbo")?.trim().toLowerCase();
 
@@ -87,13 +116,22 @@ export async function initializeConjugationsPage() {
     const data = verbs[verb];
     const typo = config.typo;
     if (!typo) throw new Error("Conjugation settings could not be loaded.");
+    const pageContent = verbContent[verb] ?? {};
 
     const title = document.createElement("h1");
     title.classList.add("verb-title");
     const translation = translations[verb] ? ` (${translations[verb]})` : "";
-    title.textContent = `${verb}${translation}`;
+    title.textContent = pageContent.titulo ?? `${verb}${translation}`;
+    if (pageContent.titulo) title.classList.add("verb-title-exact");
     const titleRow = document.createElement("div");
     titleRow.classList.add("verb-page-heading");
+    if (pageContent?.imagen) {
+      const image = document.createElement("img");
+      image.classList.add("verb-page-image");
+      image.src = pageContent.imagen;
+      image.alt = pageContent.imagen_alt ?? `Ilustración de ${verb}`;
+      titleRow.appendChild(image);
+    }
     titleRow.appendChild(title);
     if (configContainsVerb(vocabularyConfig, verb)) {
       titleRow.appendChild(createVerbPageLink("vocab.html", "Go to Vocabulary", verb));
@@ -101,13 +139,13 @@ export async function initializeConjugationsPage() {
     container.appendChild(titleRow);
     document.title = `Conjugaciones: ${verb}`;
 
-    renderConjugationGroup(container, "presente", data.indicativo, typo.indicativo?.presente);
-    renderConjugationGroup(container, "pasado", data.indicativo, typo.indicativo?.pasado);
-    renderConjugationGroup(container, "futuro", data.indicativo, typo.indicativo?.futuro);
-    renderConjugationGroup(container, "condicional", data.condicional, typo.condicional);
-    renderConjugationGroup(container, "subjuntivo", data.subjuntivo, typo.subjuntivo);
-    renderConjugationGroup(container, "imperativo", data.imperativo, typo.imperativo);
-    renderConjugationGroup(container, "formas_no_personales", data.formas_no_personales, typo.formas_no_personales);
+    renderConjugationGroup(container, "presente", data.indicativo, typo.indicativo?.presente, pageContent, "indicativo");
+    renderConjugationGroup(container, "pasado", data.indicativo, typo.indicativo?.pasado, pageContent, "indicativo");
+    renderConjugationGroup(container, "futuro", data.indicativo, typo.indicativo?.futuro, pageContent, "indicativo");
+    renderConjugationGroup(container, "condicional", data.condicional, typo.condicional, pageContent, "condicional");
+    renderConjugationGroup(container, "subjuntivo", data.subjuntivo, typo.subjuntivo, pageContent, "subjuntivo");
+    renderConjugationGroup(container, "imperativo", data.imperativo, typo.imperativo, pageContent, "imperativo");
+    renderConjugationGroup(container, "formas_no_personales", data.formas_no_personales, typo.formas_no_personales, pageContent, "formas_no_personales");
   } catch (cause) {
     showMessage(error, `Error: ${cause.message}`);
   }
