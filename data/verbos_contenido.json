@@ -1,16 +1,16 @@
 {
-  "caminar": {
-    "imagen": "images/caminar.jpg",
-    "imagen_alt": "Illustration of a woman walking",
-    "titulo": "CAMINAR – TO WALK",
-    "ocultar_grupos": ["imperativo"],
+  "bailar": {
+    "imagen": "images/bailar.png",
+    "imagen_alt": "Illustration of a couple dancing",
+    "titulo": "BAILAR – TO DANCE",
     "encabezados": {
       "grupos": {
         "presente": "PRESENTE - PRESENT",
         "pasado": "PASADO - PAST",
         "futuro": "FUTURO - FUTURE",
         "condicional": "CONDICIONAL - CONDITIONAL",
-        "subjuntivo": "SUBJUNTIVO - SUBJUNCTIVE"
+        "subjuntivo": "SUBJUNTIVO - SUBJUNCTIVE",
+        "imperativo": "IMPERATIVO – IMPERATIVE (command)"
       },
       "tiempos": {
         "indicativo": {
@@ -27,6 +27,304 @@
         "subjuntivo": {
           "presente": "SUBJUNTIVO PRESENTE - PRESENT SUBJUNCTIVE",
           "pretérito_imperfecto_ra": "SUBJUNTIVO PASADO - PAST SUBJUNCTIVE"
+        },
+        "imperativo": {
+          "afirmativo": "IMPERATIVO POSITIVO – POSITIVE IMPERATIVE",
+          "negativo": "IMPERATIVO NEGATIVO - NEGATIVE IMPERATIVE"
+        }
+      }
+    },
+    "contextos": {
+      "subjuntivo": {
+        "presente": {
+          "es": "Ella espera que",
+          "en": "She hopes that"
+        },
+        "pretérito_imperfecto_ra": {
+          "es": "Ella esperó que",
+          "en": "She hoped that"
+        }
+      }
+    },
+    "pronombres": {
+      "indicativo": {
+        "presente": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        },
+        "presente_progresivo": {
+          "3s": "Él",
+          "3p": "Ellas"
+        },
+        "pretérito_perfecto_simple": {
+          "3s": "Él",
+          "3p": "Ellos"
+        },
+        "pretérito_perfecto_compuesto": {
+          "3s": "Él",
+          "3p": "Ellas"
+        },
+        "pretérito_imperfecto": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        },
+        "futuro_simple": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        }
+      },
+      "condicional": {
+        "simple": {
+          "3s": "Él",
+          "3p": "Ellos"
+        }
+      },
+      "subjuntivo": {
+        "presente": {
+          "3s": "Él",
+          "3p": "Ellos"
+        },
+        "pretérito_imperfecto_ra": {
+          "3s": "Él",
+          "3p": "Ellas"
+        }
+      },
+      "imperativo": {
+        "afirmativo": {
+          "2s": "(TÚ)",
+          "2p": "USTEDES"
+        },
+        "negativo": {
+          "2s": "(TÚ)",
+          "2p": "(USTEDES)"
+        }
+      }
+    },
+    "formas": {
+      "imperativo": {
+        "afirmativo": {
+          "2s": "¡Baila!",
+          "2p": "¡Bailen!"
+        },
+        "negativo": {
+          "2s": "¡No bailes!",
+          "2p": "¡No bailen!"
+        }
+      }
+    },
+    "mostrar_formas": {
+      "indicativo": {
+        "presente": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "presente_progresivo": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_perfecto_simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_perfecto_compuesto": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_imperfecto": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "futuro_simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "condicional": {
+        "simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "subjuntivo": {
+        "presente": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_imperfecto_ra": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "imperativo": {
+        "afirmativo": [
+          "2s",
+          "2p"
+        ],
+        "negativo": [
+          "2s",
+          "2p"
+        ]
+      }
+    },
+    "traducciones": {
+      "indicativo": {
+        "presente": {
+          "1s": "I dance",
+          "2s": "You dance",
+          "3s": "She dances",
+          "1p": "We dance",
+          "2p": "You guys dance",
+          "3p": "They dance"
+        },
+        "presente_progresivo": {
+          "1s": "I am dancing",
+          "2s": "You are dancing",
+          "3s": "He is dancing",
+          "1p": "We are dancing",
+          "2p": "You guys are dancing",
+          "3p": "They are dancing"
+        },
+        "pretérito_perfecto_simple": {
+          "1s": "I danced",
+          "2s": "You danced",
+          "3s": "He danced",
+          "1p": "We danced",
+          "2p": "You guys danced",
+          "3p": "They danced"
+        },
+        "pretérito_perfecto_compuesto": {
+          "1s": "I have danced",
+          "2s": "You have danced",
+          "3s": "He has danced",
+          "1p": "We have danced",
+          "2p": "You guys have danced",
+          "3p": "They have danced"
+        },
+        "pretérito_imperfecto": {
+          "1s": "I used to dance",
+          "2s": "You used to dance",
+          "3s": "She used to dance",
+          "1p": "We used to dance",
+          "2p": "You guys used to dance",
+          "3p": "They used to dance"
+        },
+        "futuro_simple": {
+          "1s": "I will dance",
+          "2s": "You will dance",
+          "3s": "She will dance",
+          "1p": "We will dance",
+          "2p": "You guys will dance",
+          "3p": "They will dance"
+        }
+      },
+      "condicional": {
+        "simple": {
+          "1s": "I would dance",
+          "2s": "You would dance",
+          "3s": "He would dance",
+          "1p": "We would dance",
+          "2p": "You guys would dance",
+          "3p": "They would dance"
+        }
+      },
+      "subjuntivo": {
+        "presente": {
+          "1s": "I will dance",
+          "2s": "you will dance",
+          "3s": "he will dance",
+          "1p": "we will dance",
+          "2p": "you guys will dance",
+          "3p": "they will dance"
+        },
+        "pretérito_imperfecto_ra": {
+          "1s": "that I danced",
+          "2s": "that you danced",
+          "3s": "that he danced",
+          "1p": "that we danced",
+          "2p": "that you guys danced",
+          "3p": "that they danced"
+        }
+      },
+      "imperativo": {
+        "afirmativo": {
+          "2s": "You, dance!",
+          "2p": "You guys, dance!"
+        },
+        "negativo": {
+          "2s": "Don´t you dance!",
+          "2p": "Don´t you guys dance!"
+        }
+      }
+    }
+  },
+  "caminar": {
+    "imagen": "images/caminar.jpg",
+    "imagen_alt": "Illustration of a woman walking",
+    "titulo": "CAMINAR – TO WALK",
+    "encabezados": {
+      "grupos": {
+        "presente": "PRESENTE - PRESENT",
+        "pasado": "PASADO - PAST",
+        "futuro": "FUTURO - FUTURE",
+        "condicional": "CONDICIONAL - CONDITIONAL",
+        "subjuntivo": "SUBJUNTIVO - SUBJUNCTIVE",
+        "imperativo": "IMPERATIVO – IMPERATIVE (command)"
+      },
+      "tiempos": {
+        "indicativo": {
+          "presente": "PRESENTE – SIMPLE PRESENT",
+          "presente_progresivo": "PRESENTE PROGRESIVO – PRESENT PROGRESSIVE",
+          "pretérito_perfecto_simple": "PRETÉRITO – PRETERITE (Simple Past)",
+          "pretérito_perfecto_compuesto": "PASADO PERFECTO – PAST PERFECT",
+          "pretérito_imperfecto": "IMPERFECTO - IMPERFECT",
+          "futuro_simple": "FUTURO - FUTURE"
+        },
+        "condicional": {
+          "simple": "CONDICIONAL - CONDITIONAL"
+        },
+        "subjuntivo": {
+          "presente": "SUBJUNTIVO PRESENTE - PRESENT SUBJUNCTIVE",
+          "pretérito_imperfecto_ra": "SUBJUNTIVO PASADO - PAST SUBJUNCTIVE"
+        },
+        "imperativo": {
+          "afirmativo": "IMPERATIVO POSITIVO – POSITIVE IMPERATIVE",
+          "negativo": "IMPERATIVO NEGATIVO - NEGATIVE IMPERATIVE"
         }
       }
     },
@@ -44,19 +342,158 @@
     },
     "pronombres": {
       "indicativo": {
-        "presente": {"3s": "Ella", "3p": "Ellos"},
-        "presente_progresivo": {"3s": "Él", "3p": "Ellas"},
-        "pretérito_perfecto_simple": {"3s": "Él", "3p": "Ellos"},
-        "pretérito_perfecto_compuesto": {"3s": "Él", "3p": "Ellas"},
-        "pretérito_imperfecto": {"3s": "Ella", "3p": "Ellos"},
-        "futuro_simple": {"3s": "Ella", "3p": "Ellos"}
+        "presente": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        },
+        "presente_progresivo": {
+          "3s": "Él",
+          "3p": "Ellas"
+        },
+        "pretérito_perfecto_simple": {
+          "3s": "Él",
+          "3p": "Ellos"
+        },
+        "pretérito_perfecto_compuesto": {
+          "3s": "Él",
+          "3p": "Ellas"
+        },
+        "pretérito_imperfecto": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        },
+        "futuro_simple": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        }
       },
       "condicional": {
-        "simple": {"3s": "Él", "3p": "Ellos"}
+        "simple": {
+          "3s": "Él",
+          "3p": "Ellos"
+        }
       },
       "subjuntivo": {
-        "presente": {"3s": "Él", "3p": "Ellos"},
-        "pretérito_imperfecto_ra": {"3s": "Él", "3p": "Ellas"}
+        "presente": {
+          "3s": "Él",
+          "3p": "Ellos"
+        },
+        "pretérito_imperfecto_ra": {
+          "3s": "Él",
+          "3p": "Ellas"
+        }
+      },
+      "imperativo": {
+        "afirmativo": {
+          "2s": "(TÚ)",
+          "2p": "USTEDES"
+        },
+        "negativo": {
+          "2s": "(TÚ)",
+          "2p": "(USTEDES)"
+        }
+      }
+    },
+    "formas": {
+      "imperativo": {
+        "afirmativo": {
+          "2s": "¡Camina!",
+          "2p": "¡Caminen!"
+        },
+        "negativo": {
+          "2s": "¡No camines!",
+          "2p": "¡No caminen!"
+        }
+      }
+    },
+    "mostrar_formas": {
+      "indicativo": {
+        "presente": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "presente_progresivo": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_perfecto_simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_perfecto_compuesto": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_imperfecto": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "futuro_simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "condicional": {
+        "simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "subjuntivo": {
+        "presente": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_imperfecto_ra": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "imperativo": {
+        "afirmativo": [
+          "2s",
+          "2p"
+        ],
+        "negativo": [
+          "2s",
+          "2p"
+        ]
       }
     },
     "traducciones": {
@@ -146,6 +583,591 @@
         "negativo": {
           "2s": "Don´t you walk!",
           "2p": "Don´t you guys walk!"
+        }
+      }
+    }
+  },
+  "cantar": {
+    "imagen": "images/cantar.jpg",
+    "imagen_alt": "Illustration of a woman singing into a microphone",
+    "titulo": "CANTAR – TO SING",
+    "encabezados": {
+      "grupos": {
+        "presente": "PRESENTE - PRESENT",
+        "pasado": "PASADO - PAST",
+        "futuro": "FUTURO - FUTURE",
+        "condicional": "CONDICIONAL - CONDITIONAL",
+        "subjuntivo": "SUBJUNTIVO - SUBJUNCTIVE",
+        "imperativo": "IMPERATIVO – IMPERATIVE (command)"
+      },
+      "tiempos": {
+        "indicativo": {
+          "presente": "PRESENTE – SIMPLE PRESENT",
+          "presente_progresivo": "PRESENTE PROGRESIVO – PRESENT PROGRESSIVE",
+          "pretérito_perfecto_simple": "PRETÉRITO – PRETERITE (Simple Past)",
+          "pretérito_perfecto_compuesto": "PASADO PERFECTO – PAST PERFECT",
+          "pretérito_imperfecto": "IMPERFECTO - IMPERFECT",
+          "futuro_simple": "FUTURO - FUTURE"
+        },
+        "condicional": {
+          "simple": "CONDICIONAL - CONDITIONAL"
+        },
+        "subjuntivo": {
+          "presente": "SUBJUNTIVO PRESENTE - PRESENT SUBJUNCTIVE",
+          "pretérito_imperfecto_ra": "SUBJUNTIVO PASADO - PAST SUBJUNCTIVE"
+        },
+        "imperativo": {
+          "afirmativo": "IMPERATIVO POSITIVO – POSITIVE IMPERATIVE",
+          "negativo": "IMPERATIVO NEGATIVO - NEGATIVE IMPERATIVE"
+        }
+      }
+    },
+    "contextos": {
+      "subjuntivo": {
+        "presente": {
+          "es": "Ella espera… que…",
+          "en": "She hopes that"
+        },
+        "pretérito_imperfecto_ra": {
+          "es": "Ella esperó que",
+          "en": "She hoped that"
+        }
+      }
+    },
+    "pronombres": {
+      "indicativo": {
+        "presente": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        },
+        "presente_progresivo": {
+          "3s": "Él",
+          "3p": "Ellas"
+        },
+        "pretérito_perfecto_simple": {
+          "3s": "Él",
+          "3p": "Ellos"
+        },
+        "pretérito_perfecto_compuesto": {
+          "3s": "Él",
+          "3p": "Ellas"
+        },
+        "pretérito_imperfecto": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        },
+        "futuro_simple": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        }
+      },
+      "condicional": {
+        "simple": {
+          "3s": "Él",
+          "3p": "Ellos"
+        }
+      },
+      "subjuntivo": {
+        "presente": {
+          "3s": "Él",
+          "3p": "Ellos"
+        },
+        "pretérito_imperfecto_ra": {
+          "3s": "Él"
+        }
+      },
+      "imperativo": {
+        "afirmativo": {
+          "2s": "(TÚ)",
+          "2p": "USTEDES"
+        },
+        "negativo": {
+          "2s": "(TÚ)",
+          "2p": "(USTEDES)"
+        }
+      }
+    },
+    "formas": {
+      "imperativo": {
+        "afirmativo": {
+          "2s": "¡Canta!",
+          "2p": "¡Canten!"
+        },
+        "negativo": {
+          "2s": "¡No cantes!",
+          "2p": "¡No canten!"
+        }
+      }
+    },
+    "mostrar_formas": {
+      "indicativo": {
+        "presente": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "presente_progresivo": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_perfecto_simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_perfecto_compuesto": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_imperfecto": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "futuro_simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "condicional": {
+        "simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "subjuntivo": {
+        "presente": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_imperfecto_ra": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p"
+        ]
+      },
+      "imperativo": {
+        "afirmativo": [
+          "2s",
+          "2p"
+        ],
+        "negativo": [
+          "2s",
+          "2p"
+        ]
+      }
+    },
+    "traducciones": {
+      "indicativo": {
+        "presente": {
+          "1s": "I sing",
+          "2s": "You sing",
+          "3s": "She sings",
+          "1p": "We sing",
+          "2p": "You guys sing",
+          "3p": "They sing"
+        },
+        "presente_progresivo": {
+          "1s": "I am singing",
+          "2s": "You are singing",
+          "3s": "He is singing",
+          "1p": "We are singing",
+          "2p": "You guys are singing",
+          "3p": "They are singing"
+        },
+        "pretérito_perfecto_simple": {
+          "1s": "I sang",
+          "2s": "You sang",
+          "3s": "He sang",
+          "1p": "We sang",
+          "2p": "You guys sang",
+          "3p": "They sang"
+        },
+        "pretérito_perfecto_compuesto": {
+          "1s": "I have sung",
+          "2s": "You have sung",
+          "3s": "He has sung",
+          "1p": "We have sung",
+          "2p": "You guys have sung",
+          "3p": "They have sung"
+        },
+        "pretérito_imperfecto": {
+          "1s": "I used to sing",
+          "2s": "You used to sing",
+          "3s": "She used to sing",
+          "1p": "We used to sing",
+          "2p": "You guys used to sing",
+          "3p": "They used to sing"
+        },
+        "futuro_simple": {
+          "1s": "I will sing",
+          "2s": "You will sing",
+          "3s": "She will sing",
+          "1p": "We will sing",
+          "2p": "You guys will sing",
+          "3p": "They will sing"
+        }
+      },
+      "condicional": {
+        "simple": {
+          "1s": "I would sing",
+          "2s": "You would sing",
+          "3s": "He would sing",
+          "1p": "We would sing",
+          "2p": "You guys would sing",
+          "3p": "They would sing"
+        }
+      },
+      "subjuntivo": {
+        "presente": {
+          "1s": "I will sing",
+          "2s": "you will sing",
+          "3s": "he will sing",
+          "1p": "we will sing",
+          "2p": "you guys will sing",
+          "3p": "they will sing"
+        },
+        "pretérito_imperfecto_ra": {
+          "1s": "I sang",
+          "2s": "you sang",
+          "3s": "he sang",
+          "1p": "we sang",
+          "2p": "you guys sang"
+        }
+      },
+      "imperativo": {
+        "afirmativo": {
+          "2s": "You, sing!",
+          "2p": "You guys, sing!"
+        },
+        "negativo": {
+          "2s": "Don´t you sing!",
+          "2p": "Don´t you guys sing!"
+        }
+      }
+    }
+  },
+  "comprar": {
+    "imagen": "images/comprar.jpg",
+    "imagen_alt": "Illustration of a person carrying shopping bags",
+    "titulo": "COMPRAR – TO BUY",
+    "encabezados": {
+      "grupos": {
+        "presente": "PRESENTE - PRESENT",
+        "pasado": "PASADO - PAST",
+        "futuro": "FUTURO - FUTURE",
+        "condicional": "CONDICIONAL - CONDITIONAL",
+        "subjuntivo": "SUBJUNTIVO - SUBJUNCTIVE",
+        "imperativo": "IMPERATIVO – IMPERATIVE (command)"
+      },
+      "tiempos": {
+        "indicativo": {
+          "presente": "PRESENTE – SIMPLE PRESENT",
+          "presente_progresivo": "PRESENTE PROGRESIVO – PRESENT PROGRESSIVE",
+          "pretérito_perfecto_simple": "PRETÉRITO – PRETERITE (Simple Past)",
+          "pretérito_perfecto_compuesto": "PASADO PERFECTO – PAST PERFECT",
+          "pretérito_imperfecto": "IMPERFECTO - IMPERFECT",
+          "futuro_simple": "FUTURO - FUTURE"
+        },
+        "condicional": {
+          "simple": "CONDICIONAL - CONDITIONAL"
+        },
+        "subjuntivo": {
+          "presente": "SUBJUNTIVO PRESENTE - PRESENT SUBJUNCTIVE",
+          "pretérito_imperfecto_ra": "SUBJUNTIVO PASADO - PAST SUBJUNCTIVE"
+        },
+        "imperativo": {
+          "afirmativo": "IMPERATIVO POSITIVO – POSITIVE IMPERATIVE",
+          "negativo": "IMPERATIVO NEGATIVO - NEGATIVE IMPERATIVE"
+        }
+      }
+    },
+    "contextos": {
+      "subjuntivo": {
+        "presente": {
+          "es": "Ella espera que",
+          "en": "She hopes that"
+        },
+        "pretérito_imperfecto_ra": {
+          "es": "Ella esperó que",
+          "en": "She hoped that"
+        }
+      }
+    },
+    "pronombres": {
+      "indicativo": {
+        "presente": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        },
+        "presente_progresivo": {
+          "3s": "Él",
+          "3p": "Ellas"
+        },
+        "pretérito_perfecto_simple": {
+          "3s": "Él",
+          "3p": "Ellos"
+        },
+        "pretérito_perfecto_compuesto": {
+          "3s": "Él",
+          "3p": "Ellas"
+        },
+        "pretérito_imperfecto": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        },
+        "futuro_simple": {
+          "3s": "Ella",
+          "3p": "Ellos"
+        }
+      },
+      "condicional": {
+        "simple": {
+          "3s": "Él",
+          "3p": "Ellos"
+        }
+      },
+      "subjuntivo": {
+        "presente": {
+          "3s": "Él",
+          "3p": "Ellos"
+        },
+        "pretérito_imperfecto_ra": {
+          "3s": "Él",
+          "3p": "Ellos"
+        }
+      },
+      "imperativo": {
+        "afirmativo": {
+          "2s": "(TÚ)",
+          "2p": "USTEDES"
+        },
+        "negativo": {
+          "2s": "(TÚ)",
+          "2p": "(USTEDES)"
+        }
+      }
+    },
+    "formas": {
+      "imperativo": {
+        "afirmativo": {
+          "2s": "¡Compra!",
+          "2p": "¡Compren!"
+        },
+        "negativo": {
+          "2s": "¡No compres!",
+          "2p": "¡No compren!"
+        }
+      }
+    },
+    "mostrar_formas": {
+      "indicativo": {
+        "presente": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "presente_progresivo": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_perfecto_simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_perfecto_compuesto": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_imperfecto": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "futuro_simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "condicional": {
+        "simple": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "subjuntivo": {
+        "presente": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ],
+        "pretérito_imperfecto_ra": [
+          "1s",
+          "2s",
+          "3s",
+          "1p",
+          "2p",
+          "3p"
+        ]
+      },
+      "imperativo": {
+        "afirmativo": [
+          "2s",
+          "2p"
+        ],
+        "negativo": [
+          "2s",
+          "2p"
+        ]
+      }
+    },
+    "traducciones": {
+      "indicativo": {
+        "presente": {
+          "1s": "I buy",
+          "2s": "You buy",
+          "3s": "She buys",
+          "1p": "We buy",
+          "2p": "You guys buy",
+          "3p": "They buy"
+        },
+        "presente_progresivo": {
+          "1s": "I am buying",
+          "2s": "You are buying",
+          "3s": "He is buying",
+          "1p": "We are buying",
+          "2p": "You guys are buying",
+          "3p": "They are buying"
+        },
+        "pretérito_perfecto_simple": {
+          "1s": "I bought",
+          "2s": "You bought",
+          "3s": "He bought",
+          "1p": "We bought",
+          "2p": "You guys bought",
+          "3p": "They bought"
+        },
+        "pretérito_perfecto_compuesto": {
+          "1s": "I have bought",
+          "2s": "You have bought",
+          "3s": "He has bought",
+          "1p": "We have bought",
+          "2p": "You guys have bought",
+          "3p": "They have bought"
+        },
+        "pretérito_imperfecto": {
+          "1s": "I used to buy",
+          "2s": "You used to buy",
+          "3s": "She used to buy",
+          "1p": "We used to buy",
+          "2p": "You guys used to buy",
+          "3p": "They used to buy"
+        },
+        "futuro_simple": {
+          "1s": "I will buy",
+          "2s": "You will buy",
+          "3s": "She will buy",
+          "1p": "We will buy",
+          "2p": "You guys will buy",
+          "3p": "They will buy"
+        }
+      },
+      "condicional": {
+        "simple": {
+          "1s": "I would buy",
+          "2s": "You would buy",
+          "3s": "He would buy",
+          "1p": "We would buy",
+          "2p": "You guys would buy",
+          "3p": "They would buy"
+        }
+      },
+      "subjuntivo": {
+        "presente": {
+          "1s": "I will buy",
+          "2s": "you will buy",
+          "3s": "he will buy",
+          "1p": "we will buy",
+          "2p": "you guys will buy",
+          "3p": "they will buy"
+        },
+        "pretérito_imperfecto_ra": {
+          "1s": "I bought",
+          "2s": "you bought",
+          "3s": "he bought",
+          "1p": "we bought",
+          "2p": "you guys bought",
+          "3p": "they bought"
+        }
+      },
+      "imperativo": {
+        "afirmativo": {
+          "2s": "You, buy!",
+          "2p": "You guys, buy!"
+        },
+        "negativo": {
+          "2s": "Don´t you buy!",
+          "2p": "Don´t you guys buy!"
         }
       }
     }

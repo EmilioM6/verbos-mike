@@ -40,7 +40,8 @@ Optional verb-page images and English conjugation glosses live in
 tense. Each tense maps the same person keys used by `data/verbos.json` to its
 English translation. Optional `titulo`, `encabezados`, `contextos`, and
 `pronombres` fields can preserve a source document's exact page wording and
-examples; `ocultar_grupos` omits conjugation groups that should not appear.
+examples. Use `mostrar_formas` to list only forms present in a source, and
+`formas` for display-specific punctuation such as imperative exclamation marks.
 
 Run the site through a local web server so the browser can load its modules and
 JSON files. The GitHub Pages workflow deploys the repository root, including

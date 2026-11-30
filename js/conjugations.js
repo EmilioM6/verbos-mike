@@ -22,7 +22,16 @@ const conjugationNames = {
   negativo: "Negativo"
 };
 
-function createConjugationTable(data, title, formTranslations = {}, context, pronounOverrides = {}, captionTitle) {
+function createConjugationTable(
+  data,
+  title,
+  formTranslations = {},
+  context,
+  pronounOverrides = {},
+  captionTitle,
+  formOverrides = {},
+  visibleKeys
+) {
   const table = document.createElement("table");
   table.classList.add("conjugation-table");
 
@@ -44,6 +53,7 @@ function createConjugationTable(data, title, formTranslations = {}, context, pro
 
   for (const [key, pronoun] of pronouns) {
     if (!Object.hasOwn(data, key) || data[key] === null) continue;
+    if (Array.isArray(visibleKeys) && !visibleKeys.includes(key)) continue;
 
     const row = document.createElement("tr");
     const pronounCell = document.createElement("th");
@@ -51,7 +61,7 @@ function createConjugationTable(data, title, formTranslations = {}, context, pro
     pronounCell.textContent = pronounOverrides[key] ?? pronoun;
     const conjugationCell = document.createElement("td");
     const form = document.createElement("span");
-    form.textContent = data[key];
+    form.textContent = formOverrides[key] ?? data[key];
     conjugationCell.appendChild(form);
     if (formTranslations[key]) {
       const translation = document.createElement("span");
@@ -89,7 +99,9 @@ function renderConjugationGroup(container, label, typeData, names, pageContent =
       pageContent.traducciones?.[sectionName]?.[name],
       pageContent.contextos?.[sectionName]?.[name],
       pageContent.pronombres?.[sectionName]?.[name],
-      pageContent.encabezados?.tiempos?.[sectionName]?.[name]
+      pageContent.encabezados?.tiempos?.[sectionName]?.[name],
+      pageContent.formas?.[sectionName]?.[name],
+      pageContent.mostrar_formas?.[sectionName]?.[name]
     ));
   }
 }
