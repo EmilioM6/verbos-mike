@@ -37,12 +37,12 @@
     "contextos": {
       "subjuntivo": {
         "presente": {
-          "es": "Ella espera que",
-          "en": "She hopes that"
+          "es": "Ella espera que...",
+          "en": "She hopes that..."
         },
         "pretérito_imperfecto_ra": {
-          "es": "Ella esperó que",
-          "en": "She hoped that"
+          "es": "Ella esperó que...",
+          "en": "She hoped that..."
         }
       }
     },
@@ -331,12 +331,12 @@
     "contextos": {
       "subjuntivo": {
         "presente": {
-          "es": "Ella espera… que",
-          "en": "She hopes that"
+          "es": "Ella espera… que...",
+          "en": "She hopes that..."
         },
         "pretérito_imperfecto_ra": {
-          "es": "Ella esperó… que",
-          "en": "She hoped that"
+          "es": "Ella esperó… que...",
+          "en": "She hoped that..."
         }
       }
     },
@@ -625,12 +625,12 @@
     "contextos": {
       "subjuntivo": {
         "presente": {
-          "es": "Ella espera… que…",
-          "en": "She hopes that"
+          "es": "Ella espera… que...",
+          "en": "She hopes that..."
         },
         "pretérito_imperfecto_ra": {
-          "es": "Ella esperó que",
-          "en": "She hoped that"
+          "es": "Ella esperó que...",
+          "en": "She hoped that..."
         }
       }
     },
@@ -916,12 +916,12 @@
     "contextos": {
       "subjuntivo": {
         "presente": {
-          "es": "Ella espera que",
-          "en": "She hopes that"
+          "es": "Ella espera que...",
+          "en": "She hopes that..."
         },
         "pretérito_imperfecto_ra": {
-          "es": "Ella esperó que",
-          "en": "She hoped that"
+          "es": "Ella esperó que...",
+          "en": "She hoped that..."
         }
       }
     },

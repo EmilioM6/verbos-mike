@@ -345,17 +345,28 @@ body > h2 {
     font-size: 13px;
 }
 
-.conjugation-context {
-    display: block;
-    margin-top: 5px;
-    color: #555;
-    font-size: 13px;
-    font-weight: 400;
-    text-transform: none;
+.conjugation-table td.conjugation-context-cell {
+    padding: 13px 14px;
+    border-bottom: 1px solid #ddd;
+    background-color: #f3f3f3;
 }
 
-.conjugation-context span {
+.conjugation-context-es,
+.conjugation-context-en {
     display: block;
+}
+
+.conjugation-context-es {
+    color: #161616;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.conjugation-context-en {
+    margin-top: 3px;
+    color: #555;
+    font-size: 15px;
 }
 
 .conjugation-table th {

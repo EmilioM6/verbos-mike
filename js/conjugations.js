@@ -37,19 +37,26 @@ function createConjugationTable(
 
   const caption = document.createElement("caption");
   caption.textContent = captionTitle ?? conjugationNames[title] ?? title;
+  table.appendChild(caption);
+
   if (context) {
-    const contextBlock = document.createElement("span");
-    contextBlock.classList.add("conjugation-context");
+    const contextRow = document.createElement("tr");
+    contextRow.classList.add("conjugation-context-row");
+    const contextCell = document.createElement("td");
+    contextCell.colSpan = 2;
+    contextCell.classList.add("conjugation-context-cell");
     const spanishContext = document.createElement("span");
+    spanishContext.classList.add("conjugation-context-es");
     spanishContext.lang = "es";
     spanishContext.textContent = context.es;
     const englishContext = document.createElement("span");
+    englishContext.classList.add("conjugation-context-en");
     englishContext.lang = "en";
     englishContext.textContent = context.en;
-    contextBlock.append(spanishContext, englishContext);
-    caption.appendChild(contextBlock);
+    contextCell.append(spanishContext, englishContext);
+    contextRow.appendChild(contextCell);
+    table.appendChild(contextRow);
   }
-  table.appendChild(caption);
 
   for (const [key, pronoun] of pronouns) {
     if (!Object.hasOwn(data, key) || data[key] === null) continue;
